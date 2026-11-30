@@ -7161,10 +7161,10 @@
     "checked": true,
     "is_oa": true,
     "oa_status": "green",
-    "landing_page_url": "http://hdl.handle.net/11424/100750",
-    "pdf_url": null,
+    "landing_page_url": "https://avesis.marmara.edu.tr/publication/details/3497394f-0dbc-406a-bedf-85a8a5316ef4/oai",
+    "pdf_url": "https://avesis.marmara.edu.tr/publication/details/3497394f-0dbc-406a-bedf-85a8a5316ef4/oai/document.pdf",
     "license": "other-oa",
-    "source": "openalex"
+    "source": "publisher-metadata"
   },
   "10.1016/j.clnu.2018.03.009": {
     "error": "HTTP Error 504: Gateway Timeout",
@@ -44254,6 +44254,60 @@
     "landing_page_url": null,
     "pdf_url": null,
     "license": "closed",
+    "source": "openalex"
+  },
+  "10.1186/s13023-026-04590-1": {
+    "checked": true,
+    "is_oa": true,
+    "oa_status": "gold",
+    "landing_page_url": "https://doi.org/10.1186/s13023-026-04590-1",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1186/s13023-026-04590-1.pdf",
+    "license": "cc-by",
+    "source": "publisher-metadata"
+  },
+  "10.1016/j.fsi.2019.12.045": {
+    "checked": true,
+    "is_oa": false,
+    "oa_status": "closed",
+    "landing_page_url": null,
+    "pdf_url": null,
+    "license": "closed",
+    "source": "openalex"
+  },
+  "10.1016/j.fsi.2019.10.042": {
+    "checked": true,
+    "is_oa": false,
+    "oa_status": "closed",
+    "landing_page_url": null,
+    "pdf_url": null,
+    "license": "closed",
+    "source": "openalex"
+  },
+  "10.24425/pjvs.2019.129970": {
+    "checked": true,
+    "is_oa": true,
+    "oa_status": "bronze",
+    "landing_page_url": "https://doi.org/10.24425/pjvs.2019.129970",
+    "pdf_url": "https://journals.pan.pl/Content/113466/PDF/21.pdf",
+    "license": "bronze",
+    "source": "openalex"
+  },
+  "10.1002/jbt.22372": {
+    "checked": true,
+    "is_oa": false,
+    "oa_status": "closed",
+    "landing_page_url": null,
+    "pdf_url": null,
+    "license": "closed",
+    "source": "openalex"
+  },
+  "10.3168/jds.2018-15615": {
+    "checked": true,
+    "is_oa": true,
+    "oa_status": "bronze",
+    "landing_page_url": "https://doi.org/10.3168/jds.2018-15615",
+    "pdf_url": "https://www.journalofdairyscience.org/article/S0022030219304187/pdf",
+    "license": "bronze",
     "source": "openalex"
   }
 }
