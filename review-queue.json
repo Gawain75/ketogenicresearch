@@ -1,11 +1,107 @@
 {
-  "generated_at": "2026-11-30T13:38:15+00:00",
+  "generated_at": "2026-12-01T17:49:34+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 1,
-  "excluded_count": 126,
+  "auto_approved_count": 4,
+  "excluded_count": 128,
   "records": [
+    {
+      "pmid": "43023927",
+      "title": "Ketogenic Diet Effects on Liver Health in Metabolic Dysfunction-Associated Steatotic Liver Disease: A Systematic Review.",
+      "authors": [
+        "Palumbo P",
+        "Krishnapillai H",
+        "de Vreeze F",
+        "Buzzetti E",
+        "Koek GH"
+      ],
+      "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+      "date": "2026-12",
+      "date_precision": "month",
+      "year": 2026,
+      "doi": "10.1111/liv.70942",
+      "pmc": "PMC13763151",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43023927/",
+      "doi_url": "https://doi.org/10.1111/liv.70942",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763151/",
+      "areas": [
+        "MASLD / Metabolic Liver Disease"
+      ],
+      "category_confidence": 16,
+      "evidence_type": "Systematic review / meta-analysis",
+      "evidence_type_it": "Revisione sistematica / meta-analisi",
+      "source": "PubMed",
+      "first_seen": "2026-12-01",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43111344",
+      "title": "Ketogenic diet modulation of drug resistance and epigenetic biomarkers in pediatric drug-resistant epilepsy.",
+      "authors": [
+        "Bharath MM",
+        "Chauhan H",
+        "Tripathi S",
+        "Singh K",
+        "Agarwal V",
+        "Mishra P",
+        "Dhongre N",
+        "Paliwal VK"
+      ],
+      "journal": "Epileptic disorders : international epilepsy journal with videotape",
+      "date": "2026-11-30",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1002/epd2.70475",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43111344/",
+      "doi_url": "https://doi.org/10.1002/epd2.70475",
+      "pmc_url": "",
+      "areas": [
+        "Epilepsy"
+      ],
+      "category_confidence": 13,
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
+      "source": "PubMed",
+      "first_seen": "2026-12-01",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43110174",
+      "title": "Why are ketones therapeutically beneficial in brain disorders? Insights from their important physiological role in normal brain development.",
+      "authors": [
+        "Cunnane SC",
+        "Piette AL",
+        "Cholette-Tétrault S",
+        "Fernandes K",
+        "Zemmour K"
+      ],
+      "journal": "Progress in lipid research",
+      "date": "2026-11-30",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.plipres.2026.101402",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43110174/",
+      "doi_url": "https://doi.org/10.1016/j.plipres.2026.101402",
+      "pmc_url": "",
+      "areas": [
+        "Other / General"
+      ],
+      "category_confidence": 1,
+      "evidence_type": "Review",
+      "evidence_type_it": "Revisione",
+      "source": "PubMed",
+      "first_seen": "2026-12-01",
+      "status": "new",
+      "auto_eligible": false,
+      "curation_status": "excluded-low-confidence"
+    },
     {
       "pmid": "43103553",
       "title": "What do circulating ketone bodies add to atrial fibrillation risk prediction?",
@@ -34,6 +130,41 @@
       "status": "new",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43110772",
+      "title": "Ketogenic diet therapy for autoimmune epilepsy: A systematic review and meta-analysis of predominantly case-based evidence, including an exploratory comparison with infectious encephalitis.",
+      "authors": [
+        "Chen J",
+        "Zhou X",
+        "Jing Y",
+        "Aimaite M",
+        "Zhong T",
+        "Jiao Y",
+        "Li H",
+        "Guan H"
+      ],
+      "journal": "Epilepsy research",
+      "date": "2026-11-26",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.eplepsyres.2026.107962",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43110772/",
+      "doi_url": "https://doi.org/10.1016/j.eplepsyres.2026.107962",
+      "pmc_url": "",
+      "areas": [
+        "Epilepsy",
+        "Inflammation & Immunometabolism"
+      ],
+      "category_confidence": 9,
+      "evidence_type": "Systematic review / meta-analysis",
+      "evidence_type_it": "Revisione sistematica / meta-analisi",
+      "source": "PubMed",
+      "first_seen": "2026-12-01",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "43063882",
@@ -850,6 +981,42 @@
       "curation_status": "excluded-low-confidence"
     },
     {
+      "pmid": "43114523",
+      "title": "Long-term variation of dietary fiber intake in subjects with neurological diseases on a classic ketogenic dietary therapy.",
+      "authors": [
+        "De Amicis R",
+        "Pellizzari M",
+        "Leone A",
+        "Guglielmetti M",
+        "Tagliabue A",
+        "De Giorgis V",
+        "Olivotto S",
+        "Previtali R",
+        "Veggiotti P",
+        "Bertoli S"
+      ],
+      "journal": "BMC nutrition",
+      "date": "2026-09-09",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1186/s40795-026-01451-9",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43114523/",
+      "doi_url": "https://doi.org/10.1186/s40795-026-01451-9",
+      "pmc_url": "",
+      "areas": [
+        "Other / General"
+      ],
+      "category_confidence": 1,
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
+      "source": "PubMed",
+      "first_seen": "2026-12-01",
+      "status": "indexed",
+      "auto_eligible": false,
+      "curation_status": "excluded-low-confidence"
+    },
+    {
       "pmid": "42780737",
       "title": "Ketogenic therapy as a potential novel treatment approach for PTSD: an integrative review and proposed mechanistic model.",
       "authors": [
@@ -894,47 +1061,6 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43108005",
-      "title": "Augmented glycerophospholipid catabolism coincides with synaptic and cognitive deficits in a mouse model of GNB1 encephalopathy.",
-      "authors": [
-        "Tahir MM",
-        "Hou XQ",
-        "Liu X",
-        "Yi LS",
-        "Wang XY",
-        "Liao Q",
-        "Liu Y",
-        "Yan F",
-        "Li T",
-        "Wang ZZ",
-        "He XX",
-        "He ZX",
-        "Zhu XJ",
-        "Yu HL"
-      ],
-      "journal": "Orphanet journal of rare diseases",
-      "date": "2026-09-08",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1186/s13023-026-04590-1",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43108005/",
-      "doi_url": "https://doi.org/10.1186/s13023-026-04590-1",
-      "pmc_url": "",
-      "areas": [
-        "Cognitive Function",
-        "Dyslipidemia & Lipid Metabolism"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
-      "source": "PubMed",
-      "first_seen": "2026-11-30",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "42719481",
@@ -1004,6 +1130,35 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43114467",
+      "title": "Association between ketogenic diet ratio and overactive bladder and nocturia among U.S. adults with hyperlipidemia: a multiple mediation analysis of metabolic, psychological, and frailty pathways.",
+      "authors": [
+        "Sun Y",
+        "Yin M",
+        "Zhou L"
+      ],
+      "journal": "Nutrition & metabolism",
+      "date": "2026-09-05",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1186/s12986-026-01210-4",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43114467/",
+      "doi_url": "https://doi.org/10.1186/s12986-026-01210-4",
+      "pmc_url": "",
+      "areas": [
+        "Dyslipidemia & Lipid Metabolism"
+      ],
+      "category_confidence": 6,
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
+      "source": "PubMed",
+      "first_seen": "2026-12-01",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "43069041",
