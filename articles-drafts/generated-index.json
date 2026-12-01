@@ -109,7 +109,8 @@
     "43072349",
     "43086198",
     "43094278",
-    "43097893"
+    "43097893",
+    "43111344"
   ],
   "failures": [
     {
@@ -1478,7 +1479,7 @@
       "error": "Groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m2v9fhzme29te5cqydhvxz4y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8788, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
     }
   ],
-  "updated_at": "2026-11-30T14:32:41.895424+00:00",
+  "updated_at": "2026-12-01T17:54:45.750817+00:00",
   "source_unavailable_pmids": [
     "42642354",
     "42717355",
@@ -1495,8 +1496,8 @@
     "43103553"
   ],
   "last_run": {
-    "attempted_candidates": 4,
-    "published_articles": 0,
-    "status": "no_article_published"
+    "attempted_candidates": 1,
+    "published_articles": 1,
+    "status": "published"
   }
 }
