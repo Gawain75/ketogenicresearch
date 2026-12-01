@@ -4287,6 +4287,49 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43117700",
+      "title": "Higher resting LVEF following ketogenic preparation for FDG-PET imaging: evidence from a retrospective study.",
+      "authors": [
+        "Sadeghi C",
+        "Alwan M",
+        "Negmeldin F",
+        "Wright CX",
+        "Frohlich B",
+        "Miller EJ",
+        "Al Mallah MH",
+        "Feher A"
+      ],
+      "journal": "The international journal of cardiovascular imaging",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1007/s10554-026-03874-8",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43117700/",
+      "doi_url": "https://doi.org/10.1007/s10554-026-03874-8",
+      "pmc_url": "",
+      "areas": [
+        "Longevity & Healthy Aging",
+        "Cardiovascular Health"
+      ],
+      "category_confidence": 6,
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
+      "source": "PubMed",
+      "first_seen": "2026-12-01",
+      "status": "historical-completeness-audit",
+      "audit_year": 2026,
+      "audit_status": "missing-from-library",
+      "auto_eligible": true,
+      "curation_status": "audit-auto-eligible",
+      "backfill_window": "completeness-audit",
+      "promotion_status": "promoted",
+      "queued_at": "2026-12-01T23:03:18.224763+00:00",
+      "promotion_note": "Published after fresh PubMed bibliographic verification"
     }
-  ]
+  ],
+  "updated": "2026-12-01T23:03:18.225150+00:00",
+  "source": "PubMed + Library V5 + completeness audit"
 }

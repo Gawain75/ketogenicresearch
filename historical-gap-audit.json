@@ -1,6 +1,6 @@
 {
   "version": "historical-gap-audit-v1",
-  "updated_at": "2026-11-01T05:23:02.299155+00:00",
+  "updated_at": "2026-12-01T23:03:10.890573+00:00",
   "range": [
     1921,
     2026
@@ -8,24 +8,24 @@
   "completed": true,
   "years_audited": 106,
   "totals": {
-    "pertinent_records": 10808,
-    "already_present": 8575,
-    "missing_from_library": 2233,
-    "auto_eligible_missing": 5,
-    "review_needed_missing": 2228
+    "pertinent_records": 11368,
+    "already_present": 9047,
+    "missing_from_library": 2321,
+    "auto_eligible_missing": 1,
+    "review_needed_missing": 2320
   },
   "years": [
     {
       "year": 2026,
-      "pubmed_query_count": 1770,
-      "pubmed_ids_fetched": 1770,
-      "pertinent_records": 849,
-      "already_present": 746,
-      "missing_from_library": 103,
-      "auto_eligible_missing": 2,
-      "review_needed_missing": 101,
+      "pubmed_query_count": 1937,
+      "pubmed_ids_fetched": 1937,
+      "pertinent_records": 933,
+      "already_present": 813,
+      "missing_from_library": 120,
+      "auto_eligible_missing": 1,
+      "review_needed_missing": 119,
       "unusable_records": 0,
-      "coverage_percent": 87.9
+      "coverage_percent": 87.1
     },
     {
       "year": 2025,
@@ -41,10 +41,10 @@
     },
     {
       "year": 2024,
-      "pubmed_query_count": 1676,
-      "pubmed_ids_fetched": 1676,
-      "pertinent_records": 749,
-      "already_present": 648,
+      "pubmed_query_count": 1675,
+      "pubmed_ids_fetched": 1675,
+      "pertinent_records": 748,
+      "already_present": 647,
       "missing_from_library": 101,
       "auto_eligible_missing": 0,
       "review_needed_missing": 101,
@@ -128,12 +128,12 @@
       "pubmed_query_count": 1001,
       "pubmed_ids_fetched": 1001,
       "pertinent_records": 331,
-      "already_present": 277,
-      "missing_from_library": 54,
-      "auto_eligible_missing": 3,
+      "already_present": 280,
+      "missing_from_library": 51,
+      "auto_eligible_missing": 0,
       "review_needed_missing": 51,
       "unusable_records": 0,
-      "coverage_percent": 83.7
+      "coverage_percent": 84.6
     },
     {
       "year": 2016,
@@ -149,27 +149,27 @@
     },
     {
       "year": 2015,
-      "pubmed_query_count": 0,
-      "pubmed_ids_fetched": 0,
-      "pertinent_records": 0,
-      "already_present": 0,
-      "missing_from_library": 0,
+      "pubmed_query_count": 795,
+      "pubmed_ids_fetched": 795,
+      "pertinent_records": 232,
+      "already_present": 197,
+      "missing_from_library": 35,
       "auto_eligible_missing": 0,
-      "review_needed_missing": 0,
+      "review_needed_missing": 35,
       "unusable_records": 0,
-      "coverage_percent": 100.0
+      "coverage_percent": 84.9
     },
     {
       "year": 2014,
-      "pubmed_query_count": 0,
-      "pubmed_ids_fetched": 0,
-      "pertinent_records": 0,
-      "already_present": 0,
-      "missing_from_library": 0,
+      "pubmed_query_count": 750,
+      "pubmed_ids_fetched": 750,
+      "pertinent_records": 245,
+      "already_present": 206,
+      "missing_from_library": 39,
       "auto_eligible_missing": 0,
-      "review_needed_missing": 0,
+      "review_needed_missing": 39,
       "unusable_records": 0,
-      "coverage_percent": 100.0
+      "coverage_percent": 84.1
     },
     {
       "year": 2013,
