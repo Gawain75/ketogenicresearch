@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T21:01:59+00:00",
+  "generated_at": "2026-12-02T08:49:17+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 0,
+  "auto_approved_count": 2,
   "excluded_count": 128,
   "records": [
     {
@@ -67,6 +67,34 @@
       "curation_status": "excluded-low-confidence"
     },
     {
+      "pmid": "43118704",
+      "title": "Immunometabolic reprogramming in glioblastoma: Integrating ketogenic metabolic therapy with cellular and immune-targeted therapies.",
+      "authors": [
+        "Tykocki T"
+      ],
+      "journal": "Seminars in oncology",
+      "date": "2026-11-20",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.seminoncol.2026.152586",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43118704/",
+      "doi_url": "https://doi.org/10.1016/j.seminoncol.2026.152586",
+      "pmc_url": "",
+      "areas": [
+        "Oncology & Cancer Metabolism",
+        "Inflammation & Immunometabolism"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-02",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
       "pmid": "43063882",
       "title": "Alcohol-associated attenuation of postmortem β-hydroxybutyrate and complementary biochemical findings in fatal hypothermia.",
       "authors": [
@@ -91,7 +119,7 @@
       "evidence_type_it": "Altro",
       "source": "PubMed",
       "first_seen": "2026-11-21",
-      "status": "new",
+      "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
     },
@@ -121,7 +149,7 @@
       "evidence_type_it": "Altro",
       "source": "PubMed",
       "first_seen": "2026-11-18",
-      "status": "new",
+      "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
     },
@@ -151,6 +179,34 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43119515",
+      "title": "A dynamic duo? Multifaceted metabolic actions of exogenous co-delivery of lactate and ketone bodies via a novel (R)-1,3-butanediol (S)-lactate ester (LaKe) in obese adults.",
+      "authors": [
+        "Bhuiyan NH",
+        "Churchward-Venne TA"
+      ],
+      "journal": "The American journal of clinical nutrition",
+      "date": "2026-11-09",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.ajcnut.2026.101598",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43119515/",
+      "doi_url": "https://doi.org/10.1016/j.ajcnut.2026.101598",
+      "pmc_url": "",
+      "areas": [
+        "Obesity"
+      ],
+      "category_confidence": 6,
+      "evidence_type": "Other",
+      "evidence_type_it": "Altro",
+      "source": "PubMed",
+      "first_seen": "2026-12-02",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "42989060",
@@ -900,10 +956,10 @@
       "date_precision": "day",
       "year": 2026,
       "doi": "10.1186/s40795-026-01451-9",
-      "pmc": "",
+      "pmc": "PMC13822020",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43114523/",
       "doi_url": "https://doi.org/10.1186/s40795-026-01451-9",
-      "pmc_url": "",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13822020/",
       "areas": [
         "Other / General"
       ],
@@ -4287,49 +4343,6 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43117700",
-      "title": "Higher resting LVEF following ketogenic preparation for FDG-PET imaging: evidence from a retrospective study.",
-      "authors": [
-        "Sadeghi C",
-        "Alwan M",
-        "Negmeldin F",
-        "Wright CX",
-        "Frohlich B",
-        "Miller EJ",
-        "Al Mallah MH",
-        "Feher A"
-      ],
-      "journal": "The international journal of cardiovascular imaging",
-      "date": "2026-12-01",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1007/s10554-026-03874-8",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43117700/",
-      "doi_url": "https://doi.org/10.1007/s10554-026-03874-8",
-      "pmc_url": "",
-      "areas": [
-        "Longevity & Healthy Aging",
-        "Cardiovascular Health"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Observational human study",
-      "evidence_type_it": "Studio osservazionale umano",
-      "source": "PubMed",
-      "first_seen": "2026-12-01",
-      "status": "historical-completeness-audit",
-      "audit_year": 2026,
-      "audit_status": "missing-from-library",
-      "auto_eligible": true,
-      "curation_status": "audit-auto-eligible",
-      "backfill_window": "completeness-audit",
-      "promotion_status": "promoted",
-      "queued_at": "2026-12-01T23:03:18.224763+00:00",
-      "promotion_note": "Published after fresh PubMed bibliographic verification"
     }
-  ],
-  "updated": "2026-12-01T23:03:18.225150+00:00",
-  "source": "PubMed + Library V5 + completeness audit"
+  ]
 }
