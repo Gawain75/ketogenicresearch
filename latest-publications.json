@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:14:06+00:00",
+  "generated_at": "2026-12-03T09:26:59+00:00",
   "window_days": 90,
   "max_records": 100,
   "pubmed_records_fetched": 2000,
@@ -8,6 +8,102 @@
   "source": "PubMed / NCBI E-utilities",
   "count": 100,
   "publications": [
+    {
+      "pmid": "43126599",
+      "title": "[A case of infantile spasms caused by SLC2A1 gene defect combined with 16p13.11 microdeletion].",
+      "authors": [
+        "Xia PJ",
+        "Wang JC",
+        "Li JS",
+        "Yu R",
+        "Yuan KJ",
+        "Liang B"
+      ],
+      "journal": "Zhonghua er ke za zhi = Chinese journal of pediatrics",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3760/cma.j.cn112140-20260903-00689",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43126599/",
+      "doi_url": "https://doi.org/10.3760/cma.j.cn112140-20260903-00689",
+      "pmc_url": "",
+      "areas": [
+        "Diabetes & Glucose Metabolism",
+        "GLUT1 Deficiency Syndrome"
+      ],
+      "category_confidence": 2,
+      "evidence_type": "Case report / case series",
+      "evidence_type_it": "Case report / case series",
+      "source": "PubMed",
+      "first_seen": "2026-12-03",
+      "status": "new"
+    },
+    {
+      "pmid": "43125991",
+      "title": "Lost in transition? Experiences of transition from paediatric to adult ketogenic diet services: a mixed-methods service evaluation.",
+      "authors": [
+        "Whiteley VJ",
+        "Partridge E",
+        "Schoeler NE",
+        "Healy LA",
+        "Munn J",
+        "Sutherill R",
+        "Cameron T",
+        "Taylor H"
+      ],
+      "journal": "Epilepsy & behavior : E&B",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.yebeh.2026.111402",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43125991/",
+      "doi_url": "https://doi.org/10.1016/j.yebeh.2026.111402",
+      "pmc_url": "",
+      "areas": [
+        "Epilepsy"
+      ],
+      "category_confidence": 2,
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
+      "source": "PubMed",
+      "first_seen": "2026-12-03",
+      "status": "new"
+    },
+    {
+      "pmid": "43125983",
+      "title": "The impact of a modified Atkins diet on fatigue, mood, sleep and cognition in adults with epilepsy.",
+      "authors": [
+        "Diaz-Arias LA",
+        "El Zibaoui R",
+        "Habis R",
+        "Barron B",
+        "Gamaldo CE",
+        "McDonald TJW",
+        "Cervenka MC"
+      ],
+      "journal": "Epilepsy & behavior : E&B",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.yebeh.2026.111388",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43125983/",
+      "doi_url": "https://doi.org/10.1016/j.yebeh.2026.111388",
+      "pmc_url": "",
+      "areas": [
+        "Epilepsy",
+        "Cognitive Function",
+        "Circadian Rhythms"
+      ],
+      "category_confidence": 8,
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
+      "source": "PubMed",
+      "first_seen": "2026-12-03",
+      "status": "new"
+    },
     {
       "pmid": "43123447",
       "title": "Pharmacological Management of Anorexia Nervosa: Current and Emerging Strategies.",
@@ -520,7 +616,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-03",
       "status": "new"
     },
     {
@@ -1163,7 +1259,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-03",
       "status": "indexed"
     },
     {
@@ -2618,7 +2714,7 @@
       "areas": [
         "Oncology & Cancer Metabolism"
       ],
-      "category_confidence": 8,
+      "category_confidence": 11,
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
@@ -2979,111 +3075,8 @@
       "source": "PubMed",
       "first_seen": "2026-12-03",
       "status": "indexed"
-    },
-    {
-      "pmid": "42875781",
-      "title": "Correction: Protocol for a randomized controlled trial comparing saturated and unsaturated fat sources of a ketogenic diet (KETO-IM) investigating cardiovascular, inflammatory and immune function outcomes in adults living with overweight and prediabetes or type 2 diabetes in Edmonton, Canada.",
-      "authors": [
-        "Fulton JL",
-        "Gartke T",
-        "Blanco Cervantes P",
-        "Mojibi Y",
-        "Makarowski A",
-        "Mereu L",
-        "Yeung RO",
-        "Richard C",
-        "Chan CB"
-      ],
-      "journal": "Trials",
-      "date": "2026-10-14",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1186/s13063-026-10050-9",
-      "pmc": "PMC13670854",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42875781/",
-      "doi_url": "https://doi.org/10.1186/s13063-026-10050-9",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13670854/",
-      "areas": [
-        "Cardiovascular Health",
-        "Diabetes & Glucose Metabolism",
-        "Inflammation & Immunometabolism"
-      ],
-      "category_confidence": 12,
-      "evidence_type": "Randomized clinical trial",
-      "evidence_type_it": "Trial clinico randomizzato",
-      "source": "PubMed",
-      "first_seen": "2026-12-03",
-      "status": "indexed"
-    },
-    {
-      "pmid": "42869131",
-      "title": "β-Hydroxybutyrate alleviates intestinal aGVHD via remodeling gut microbiota-bile acid axis and inhibiting TLR4-NF-κB-driven Th1/Th17 differentiation.",
-      "authors": [
-        "Tian R",
-        "Deng C",
-        "Liu K",
-        "Lai H",
-        "Liao C",
-        "Tu H",
-        "Li J"
-      ],
-      "journal": "Life sciences",
-      "date": "2026-10-13",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.lfs.2026.124737",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42869131/",
-      "doi_url": "https://doi.org/10.1016/j.lfs.2026.124737",
-      "pmc_url": "",
-      "areas": [
-        "Gut Microbiome"
-      ],
-      "category_confidence": 8,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
-      "source": "PubMed",
-      "first_seen": "2026-12-03",
-      "status": "indexed"
-    },
-    {
-      "pmid": "42867412",
-      "title": "International Society of Sports Nutrition position stand: diets for body weight reduction.",
-      "authors": [
-        "Aragon AA",
-        "Campbell BI",
-        "Schoenfeld BJ",
-        "Stout JR",
-        "Kalman D",
-        "Arciero PJ",
-        "Arent SM",
-        "Kreider RB",
-        "Taylor LW",
-        "Bannock L",
-        "Wildman REC",
-        "Kerksick CM",
-        "Antonio J"
-      ],
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "date": "2026-10-13",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1080/15502783.2026.2740266",
-      "pmc": "PMC13665703",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42867412/",
-      "doi_url": "https://doi.org/10.1080/15502783.2026.2740266",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665703/",
-      "areas": [
-        "Obesity"
-      ],
-      "category_confidence": 11,
-      "evidence_type": "Guideline / consensus",
-      "evidence_type_it": "Linea guida / consensus",
-      "source": "PubMed",
-      "first_seen": "2026-12-03",
-      "status": "indexed"
     }
   ],
-  "verified_at": "2026-12-03T02:14:06+00:00",
-  "content_updated_at": "2026-12-03T02:14:06+00:00"
+  "verified_at": "2026-12-03T09:26:59+00:00",
+  "content_updated_at": "2026-12-03T09:26:59+00:00"
 }
