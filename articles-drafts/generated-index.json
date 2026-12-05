@@ -118,7 +118,8 @@
     "43123412",
     "43123447",
     "43125983",
-    "43125991"
+    "43125991",
+    "43131623"
   ],
   "failures": [
     {
@@ -1521,9 +1522,21 @@
       "at": "2026-12-03T09:31:19.896307+00:00",
       "stage": "source",
       "error": "PubMed abstract unavailable"
+    },
+    {
+      "pmid": "43139918",
+      "at": "2026-12-05T11:59:41.043603+00:00",
+      "stage": "source",
+      "error": "PubMed abstract unavailable"
+    },
+    {
+      "pmid": "43132693",
+      "at": "2026-12-05T11:59:41.814324+00:00",
+      "stage": "source",
+      "error": "PubMed abstract unavailable"
     }
   ],
-  "updated_at": "2026-12-04T04:54:02.423935+00:00",
+  "updated_at": "2026-12-05T12:01:01.941397+00:00",
   "source_unavailable_pmids": [
     "42642354",
     "42717355",
@@ -1538,10 +1551,12 @@
     "42983895",
     "42988340",
     "43103553",
-    "43126599"
+    "43126599",
+    "43132693",
+    "43139918"
   ],
   "last_run": {
-    "attempted_candidates": 2,
+    "attempted_candidates": 4,
     "published_articles": 1,
     "status": "published"
   }
