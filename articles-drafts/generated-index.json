@@ -119,7 +119,8 @@
     "43123447",
     "43125983",
     "43125991",
-    "43131623"
+    "43131623",
+    "43134428"
   ],
   "failures": [
     {
@@ -1536,7 +1537,7 @@
       "error": "PubMed abstract unavailable"
     }
   ],
-  "updated_at": "2026-12-05T12:01:01.941397+00:00",
+  "updated_at": "2026-12-05T12:41:47.376624+00:00",
   "source_unavailable_pmids": [
     "42642354",
     "42717355",
@@ -1556,7 +1557,7 @@
     "43139918"
   ],
   "last_run": {
-    "attempted_candidates": 4,
+    "attempted_candidates": 5,
     "published_articles": 1,
     "status": "published"
   }
