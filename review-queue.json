@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T11:56:15+00:00",
+  "generated_at": "2026-12-06T11:52:39+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 5,
+  "auto_approved_count": 4,
   "excluded_count": 128,
   "records": [
     {
@@ -47,38 +47,6 @@
       "curation_status": "excluded-low-confidence"
     },
     {
-      "pmid": "43132693",
-      "title": "Very-low-energy ketogenic therapy in a patient with complex cyanotic congenital heart disease and abdominal obesity: a case report.",
-      "authors": [
-        "Perazza F",
-        "Ciuca C",
-        "Collini S",
-        "Donti A",
-        "Petroni ML"
-      ],
-      "journal": "Nutrition, metabolism, and cardiovascular diseases : NMCD",
-      "date": "2026-12-01",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.numecd.2026.105100",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43132693/",
-      "doi_url": "https://doi.org/10.1016/j.numecd.2026.105100",
-      "pmc_url": "",
-      "areas": [
-        "Cardiovascular Health",
-        "Obesity"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Case report / case series",
-      "evidence_type_it": "Case report / case series",
-      "source": "PubMed",
-      "first_seen": "2026-12-05",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
       "pmid": "43131623",
       "title": "A homogeneous electrochemical-colorimetric dual-mode detection chip for β-hydroxybutyrate in milk.",
       "authors": [
@@ -110,72 +78,6 @@
       "status": "new",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43137009",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "authors": [
-        "Thakur H",
-        "Kadian M"
-      ],
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "date_precision": "month",
-      "year": 2026,
-      "doi": "10.1002/alz71965_010984",
-      "pmc": "PMC13837447",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43137009/",
-      "doi_url": "https://doi.org/10.1002/alz71965_010984",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13837447/",
-      "areas": [
-        "Supplementation & Nutraceuticals"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Review",
-      "evidence_type_it": "Revisione",
-      "source": "PubMed",
-      "first_seen": "2026-12-05",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
-      "pmid": "43136967",
-      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-      "authors": [
-        "Meikle PJ",
-        "Huynh K",
-        "Wang T",
-        "Beyene H",
-        "Liang A",
-        "Kuplicki R",
-        "Paulus M",
-        "Bastiaanssen T",
-        "Neth BJ",
-        "Arnold M",
-        "Craft S",
-        "Kaddurah-Daouk RK"
-      ],
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "date_precision": "month",
-      "year": 2026,
-      "doi": "10.1002/alz71965_006015",
-      "pmc": "PMC13837404",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43136967/",
-      "doi_url": "https://doi.org/10.1002/alz71965_006015",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13837404/",
-      "areas": [
-        "Supplementation & Nutraceuticals"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Clinical trial / intervention",
-      "evidence_type_it": "Trial clinico / intervento",
-      "source": "PubMed",
-      "first_seen": "2026-12-05",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "43110174",
@@ -238,48 +140,134 @@
       "curation_status": "excluded-low-confidence"
     },
     {
-      "pmid": "43134428",
-      "title": "Ketones uncouple Alzheimer's disease pathology and cognition from metabolic health in two mouse models.",
+      "pmid": "43142956",
+      "title": "Recent advances in epilepsy treatment and multidisciplinary management of CDKL5 deficiency disorder: an updated clinical review.",
       "authors": [
-        "Sonsalla MM",
-        "Babygirija R",
-        "Gupta S",
-        "Trebil A",
-        "Virnig B",
-        "Buckley N",
-        "Knopf BA",
-        "Cole M",
-        "Johnson M",
-        "Grunow I",
-        "Xiao F",
-        "Liu Y",
-        "Vertein D",
-        "Rigby MJ",
-        "Yeh CY",
-        "Chaudhari SN",
-        "Harris DA",
-        "Puglielli L",
-        "Lamming DW"
+        "Hu S",
+        "Fan Z",
+        "Yin J",
+        "Liu X",
+        "Ginowree NBN",
+        "Min X",
+        "Wu X",
+        "Liang S",
+        "Zhao Q",
+        "Zhang G"
       ],
-      "journal": "bioRxiv : the preprint server for biology",
-      "date": "2026-11-26",
+      "journal": "Seizure",
+      "date": "2026-11-24",
       "date_precision": "day",
       "year": 2026,
-      "doi": "10.64898/2026.11.24.768721",
-      "pmc": "PMC13826450",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43134428/",
-      "doi_url": "https://doi.org/10.64898/2026.11.24.768721",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826450/",
+      "doi": "10.1016/j.seizure.2026.11.016",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142956/",
+      "doi_url": "https://doi.org/10.1016/j.seizure.2026.11.016",
+      "pmc_url": "",
       "areas": [
-        "Alzheimer’s Disease",
-        "Cognitive Function"
+        "Epilepsy"
       ],
-      "category_confidence": 6,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
+      "category_confidence": 8,
+      "evidence_type": "Guideline / consensus",
+      "evidence_type_it": "Linea guida / consensus",
       "source": "PubMed",
-      "first_seen": "2026-12-05",
+      "first_seen": "2026-12-06",
       "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43142957",
+      "title": "Age-dependent phenotypic evolution and electroclinical trajectories in glucose transporter type 1 deficiency syndrome.",
+      "authors": [
+        "Paredes I",
+        "Barrett P",
+        "Furuta Y",
+        "Seim T",
+        "Shah E",
+        "Choi HW"
+      ],
+      "journal": "Seizure",
+      "date": "2026-11-23",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.seizure.2026.11.008",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142957/",
+      "doi_url": "https://doi.org/10.1016/j.seizure.2026.11.008",
+      "pmc_url": "",
+      "areas": [
+        "GLUT1 Deficiency Syndrome",
+        "Diabetes & Glucose Metabolism"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
+      "source": "PubMed",
+      "first_seen": "2026-12-06",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43141002",
+      "title": "Inflammation and nutritional metabolism in critically ill patients: from biological markers to immune-nutrition repair.",
+      "authors": [
+        "Luo B",
+        "He Z",
+        "He X",
+        "Mo W",
+        "Wang X",
+        "Xu W",
+        "Luo Y",
+        "Liang J"
+      ],
+      "journal": "Frontiers in medicine",
+      "date": "2026-11-20",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3389/fmed.2026.1949394",
+      "pmc": "PMC13835047",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43141002/",
+      "doi_url": "https://doi.org/10.3389/fmed.2026.1949394",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13835047/",
+      "areas": [
+        "Inflammation & Immunometabolism"
+      ],
+      "category_confidence": 13,
+      "evidence_type": "Clinical trial / intervention",
+      "evidence_type_it": "Trial clinico / intervento",
+      "source": "PubMed",
+      "first_seen": "2026-12-06",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43142958",
+      "title": "An overview of systematic reviews on ketogenic dietary therapies for epilepsy: outcome and follow-up reporting with focused appraisal of efficacy outcomes reported at ≥6 months.",
+      "authors": [
+        "Gu C",
+        "Li J",
+        "Zhao Z"
+      ],
+      "journal": "Seizure",
+      "date": "2026-11-17",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.seizure.2026.11.010",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142958/",
+      "doi_url": "https://doi.org/10.1016/j.seizure.2026.11.010",
+      "pmc_url": "",
+      "areas": [
+        "Epilepsy"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Systematic review / meta-analysis",
+      "evidence_type_it": "Revisione sistematica / meta-analisi",
+      "source": "PubMed",
+      "first_seen": "2026-12-06",
+      "status": "indexed",
       "auto_eligible": true,
       "curation_status": "auto-approved"
     },
@@ -460,34 +448,6 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43135334",
-      "title": "Prenatal-Onset Seizures, Multimodal Treatment Response, and Precision Therapy Considerations in KCNT1 p.Arg474His Epilepsy of Infancy With Migrating Focal Seizures: A Case Report.",
-      "authors": [
-        "Chaudhari K",
-        "Luat A"
-      ],
-      "journal": "Cureus",
-      "date": "2026-11-03",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.7759/cureus.119061",
-      "pmc": "PMC13832916",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43135334/",
-      "doi_url": "https://doi.org/10.7759/cureus.119061",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832916/",
-      "areas": [
-        "Epilepsy"
-      ],
-      "category_confidence": 13,
-      "evidence_type": "Case report / case series",
-      "evidence_type_it": "Case report / case series",
-      "source": "PubMed",
-      "first_seen": "2026-12-05",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "42971345",
