@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T11:52:39+00:00",
+  "generated_at": "2026-12-07T13:22:58+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 4,
-  "excluded_count": 128,
+  "auto_approved_count": 1,
+  "excluded_count": 127,
   "records": [
     {
       "pmid": "43139918",
@@ -138,138 +138,6 @@
       "status": "new",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43142956",
-      "title": "Recent advances in epilepsy treatment and multidisciplinary management of CDKL5 deficiency disorder: an updated clinical review.",
-      "authors": [
-        "Hu S",
-        "Fan Z",
-        "Yin J",
-        "Liu X",
-        "Ginowree NBN",
-        "Min X",
-        "Wu X",
-        "Liang S",
-        "Zhao Q",
-        "Zhang G"
-      ],
-      "journal": "Seizure",
-      "date": "2026-11-24",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.seizure.2026.11.016",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142956/",
-      "doi_url": "https://doi.org/10.1016/j.seizure.2026.11.016",
-      "pmc_url": "",
-      "areas": [
-        "Epilepsy"
-      ],
-      "category_confidence": 8,
-      "evidence_type": "Guideline / consensus",
-      "evidence_type_it": "Linea guida / consensus",
-      "source": "PubMed",
-      "first_seen": "2026-12-06",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
-      "pmid": "43142957",
-      "title": "Age-dependent phenotypic evolution and electroclinical trajectories in glucose transporter type 1 deficiency syndrome.",
-      "authors": [
-        "Paredes I",
-        "Barrett P",
-        "Furuta Y",
-        "Seim T",
-        "Shah E",
-        "Choi HW"
-      ],
-      "journal": "Seizure",
-      "date": "2026-11-23",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.seizure.2026.11.008",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142957/",
-      "doi_url": "https://doi.org/10.1016/j.seizure.2026.11.008",
-      "pmc_url": "",
-      "areas": [
-        "GLUT1 Deficiency Syndrome",
-        "Diabetes & Glucose Metabolism"
-      ],
-      "category_confidence": 7,
-      "evidence_type": "Observational human study",
-      "evidence_type_it": "Studio osservazionale umano",
-      "source": "PubMed",
-      "first_seen": "2026-12-06",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
-      "pmid": "43141002",
-      "title": "Inflammation and nutritional metabolism in critically ill patients: from biological markers to immune-nutrition repair.",
-      "authors": [
-        "Luo B",
-        "He Z",
-        "He X",
-        "Mo W",
-        "Wang X",
-        "Xu W",
-        "Luo Y",
-        "Liang J"
-      ],
-      "journal": "Frontiers in medicine",
-      "date": "2026-11-20",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.3389/fmed.2026.1949394",
-      "pmc": "PMC13835047",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43141002/",
-      "doi_url": "https://doi.org/10.3389/fmed.2026.1949394",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13835047/",
-      "areas": [
-        "Inflammation & Immunometabolism"
-      ],
-      "category_confidence": 13,
-      "evidence_type": "Clinical trial / intervention",
-      "evidence_type_it": "Trial clinico / intervento",
-      "source": "PubMed",
-      "first_seen": "2026-12-06",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
-      "pmid": "43142958",
-      "title": "An overview of systematic reviews on ketogenic dietary therapies for epilepsy: outcome and follow-up reporting with focused appraisal of efficacy outcomes reported at ≥6 months.",
-      "authors": [
-        "Gu C",
-        "Li J",
-        "Zhao Z"
-      ],
-      "journal": "Seizure",
-      "date": "2026-11-17",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.seizure.2026.11.010",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142958/",
-      "doi_url": "https://doi.org/10.1016/j.seizure.2026.11.010",
-      "pmc_url": "",
-      "areas": [
-        "Epilepsy"
-      ],
-      "category_confidence": 7,
-      "evidence_type": "Systematic review / meta-analysis",
-      "evidence_type_it": "Revisione sistematica / meta-analisi",
-      "source": "PubMed",
-      "first_seen": "2026-12-06",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "43063882",
@@ -448,6 +316,69 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43145064",
+      "title": "Ketogenic diet stimulates tumor cGAS-Sting pathway and attenuates systemic inflammation via Flavonifractor plautii derived uridine.",
+      "authors": [
+        "Zhang H",
+        "Deng L",
+        "Xie H",
+        "Shi J",
+        "Qin Q",
+        "Xu C",
+        "Liu C",
+        "Xu Z",
+        "Lin S",
+        "Ruan G",
+        "Li X",
+        "Bu Z",
+        "Wang Y",
+        "Ruan H",
+        "Li X",
+        "Zhang L",
+        "Wang S",
+        "Chen Y",
+        "Li C",
+        "Chen Y",
+        "Luo C",
+        "Wang J",
+        "Wang Z",
+        "Tang M",
+        "Liu T",
+        "Chen Y",
+        "Zheng X",
+        "Liu X",
+        "Zhao H",
+        "Hu H",
+        "Guo B",
+        "Chen Z",
+        "Yuan Z",
+        "Zhu S",
+        "Jiang X",
+        "Shi H"
+      ],
+      "journal": "Nature communications",
+      "date": "2026-11-02",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-78868-0",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145064/",
+      "doi_url": "https://doi.org/10.1038/s41467-026-78868-0",
+      "pmc_url": "",
+      "areas": [
+        "Oncology & Cancer Metabolism",
+        "Inflammation & Immunometabolism"
+      ],
+      "category_confidence": 9,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-07",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "42971345",
@@ -4311,40 +4242,6 @@
       "curation_status": "excluded-low-confidence"
     },
     {
-      "pmid": "41473190",
-      "title": "Nutritional strategies against dementia in rural populations.",
-      "authors": [
-        "Goncalves BS",
-        "Gannavaram NL",
-        "Yates C",
-        "Kandula A",
-        "Nayyar A",
-        "Pillai SS",
-        "Puri RK",
-        "Nayyar A"
-      ],
-      "journal": "Frontiers in nutrition",
-      "date": "2025-12-15",
-      "date_precision": "day",
-      "year": 2025,
-      "doi": "10.3389/fnut.2025.1677197",
-      "pmc": "PMC12745284",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41473190/",
-      "doi_url": "https://doi.org/10.3389/fnut.2025.1677197",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12745284/",
-      "areas": [
-        "Other / General"
-      ],
-      "category_confidence": 1,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
-      "source": "PubMed",
-      "first_seen": "2026-09-30",
-      "status": "indexed",
-      "auto_eligible": false,
-      "curation_status": "excluded-low-confidence"
-    },
-    {
       "pmid": "41380871",
       "title": "Integrated analysis of the miRNA-mRNA regulatory network and role of the miRNA 1971-x in poly-β-hydroxybutyrate (PHB) immunoenhancement in gibel carp (Carassius auratus gibelio).",
       "authors": [
@@ -4423,7 +4320,5 @@
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
     }
-  ],
-  "updated": "2026-12-06T13:57:59.835432+00:00",
-  "source": "PubMed + Library V5"
+  ]
 }
