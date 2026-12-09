@@ -1,35 +1,38 @@
 {
-  "generated_at": "2026-12-08T14:24:23+00:00",
+  "generated_at": "2026-12-09T14:48:52+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
   "auto_approved_count": 2,
-  "excluded_count": 127,
+  "excluded_count": 126,
   "records": [
     {
-      "pmid": "43149639",
-      "title": "Increased fat oxidation: a common mechanism of GLP-1 receptor agonist and ketogenic diet treatments for obesity?",
+      "pmid": "43154887",
+      "title": "Blood β-hydroxybutyrate concentrations during SGLT2 inhibitor therapy in patients with and without diabetes: Associations with clinical context and metabolic characteristics.",
       "authors": [
-        "Friedman MI",
-        "Lund J"
+        "Constanti M",
+        "Dimakopoulos G",
+        "Liakopoulos V",
+        "Kotsa K",
+        "Koufakis T"
       ],
-      "journal": "International journal of obesity (2005)",
-      "date": "2026-12-07",
+      "journal": "Medicina clinica",
+      "date": "2026-12-08",
       "date_precision": "day",
       "year": 2026,
-      "doi": "10.1038/s41366-026-02274-1",
+      "doi": "10.1016/j.medcli.2026.107697",
       "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43149639/",
-      "doi_url": "https://doi.org/10.1038/s41366-026-02274-1",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43154887/",
+      "doi_url": "https://doi.org/10.1016/j.medcli.2026.107697",
       "pmc_url": "",
       "areas": [
-        "Obesity"
+        "Diabetes & Glucose Metabolism"
       ],
-      "category_confidence": 6,
-      "evidence_type": "Review",
-      "evidence_type_it": "Revisione",
+      "category_confidence": 8,
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-08",
+      "first_seen": "2026-12-09",
       "status": "new",
       "auto_eligible": true,
       "curation_status": "auto-approved"
@@ -166,38 +169,6 @@
       "status": "new",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43151155",
-      "title": "A ketogenic diet accelerates blood-spinal cord barrier resealing and decreases spinal cord immune cell accumulation in a preclinical model of multiple sclerosis.",
-      "authors": [
-        "Plafker KS",
-        "Walton DA",
-        "Zyla-Jackson K",
-        "Pezant N",
-        "Plafker SM"
-      ],
-      "journal": "Frontiers in neurology",
-      "date": "2026-11-23",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.3389/fneur.2026.1835430",
-      "pmc": "PMC13841490",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43151155/",
-      "doi_url": "https://doi.org/10.3389/fneur.2026.1835430",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13841490/",
-      "areas": [
-        "Inflammation & Immunometabolism",
-        "Multiple Sclerosis"
-      ],
-      "category_confidence": 8,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
-      "source": "PubMed",
-      "first_seen": "2026-12-08",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "43063882",
@@ -1548,6 +1519,35 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "42624724",
+      "title": "Dietary ketogenic ratio and all-cause mortality among adults with cardiovascular-kidney-metabolic syndrome.",
+      "authors": [
+        "Guo H",
+        "Wang L",
+        "Xiao F"
+      ],
+      "journal": "Nutrition, metabolism, and cardiovascular diseases : NMCD",
+      "date": "2026-08-05",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.numecd.2026.104955",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42624724/",
+      "doi_url": "https://doi.org/10.1016/j.numecd.2026.104955",
+      "pmc_url": "",
+      "areas": [
+        "Cardiovascular Health"
+      ],
+      "category_confidence": 13,
+      "evidence_type": "Other",
+      "evidence_type_it": "Altro",
+      "source": "PubMed",
+      "first_seen": "2026-12-09",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "42620129",
@@ -4201,37 +4201,6 @@
       "category_confidence": 0,
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
-      "source": "PubMed",
-      "first_seen": "2026-09-30",
-      "status": "indexed",
-      "auto_eligible": false,
-      "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "41463929",
-      "title": "Current Understanding of Bovine Ketosis: From Molecular Basis to Farm-Level Management.",
-      "authors": [
-        "Zhang Y",
-        "Wang C",
-        "Khan MZ",
-        "Ju Z",
-        "Huang J"
-      ],
-      "journal": "Animals : an open access journal from MDPI",
-      "date": "2025-12-18",
-      "date_precision": "day",
-      "year": 2025,
-      "doi": "10.3390/ani15243644",
-      "pmc": "PMC12729550",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41463929/",
-      "doi_url": "https://doi.org/10.3390/ani15243644",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729550/",
-      "areas": [
-        "Other / General"
-      ],
-      "category_confidence": 1,
-      "evidence_type": "Review",
-      "evidence_type_it": "Revisione",
       "source": "PubMed",
       "first_seen": "2026-09-30",
       "status": "indexed",
