@@ -1,36 +1,38 @@
 {
-  "generated_at": "2026-12-09T14:48:52+00:00",
+  "generated_at": "2026-12-09T16:41:52+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 2,
+  "auto_approved_count": 1,
   "excluded_count": 126,
   "records": [
     {
-      "pmid": "43154887",
-      "title": "Blood β-hydroxybutyrate concentrations during SGLT2 inhibitor therapy in patients with and without diabetes: Associations with clinical context and metabolic characteristics.",
+      "pmid": "43158636",
+      "title": "Lifestyle and migraine: Neurobiological mechanisms and clinical evidence of the SEEDS framework. A narrative review.",
       "authors": [
-        "Constanti M",
-        "Dimakopoulos G",
-        "Liakopoulos V",
-        "Kotsa K",
-        "Koufakis T"
+        "Merlino G",
+        "Taglialatela A",
+        "Tereshko Y",
+        "Gentile C",
+        "Gigli GL",
+        "Valente M"
       ],
-      "journal": "Medicina clinica",
-      "date": "2026-12-08",
+      "journal": "Cephalalgia : an international journal of headache",
+      "date": "2026-12-09",
       "date_precision": "day",
       "year": 2026,
-      "doi": "10.1016/j.medcli.2026.107697",
+      "doi": "10.1177/03331024261511908",
       "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43154887/",
-      "doi_url": "https://doi.org/10.1016/j.medcli.2026.107697",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158636/",
+      "doi_url": "https://doi.org/10.1177/03331024261511908",
       "pmc_url": "",
       "areas": [
-        "Diabetes & Glucose Metabolism"
+        "Headache & Migraine",
+        "Exercise & Performance"
       ],
-      "category_confidence": 8,
-      "evidence_type": "Observational human study",
-      "evidence_type_it": "Studio osservazionale umano",
+      "category_confidence": 7,
+      "evidence_type": "Systematic review / meta-analysis",
+      "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
       "first_seen": "2026-12-09",
       "status": "new",
@@ -1519,35 +1521,6 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "42624724",
-      "title": "Dietary ketogenic ratio and all-cause mortality among adults with cardiovascular-kidney-metabolic syndrome.",
-      "authors": [
-        "Guo H",
-        "Wang L",
-        "Xiao F"
-      ],
-      "journal": "Nutrition, metabolism, and cardiovascular diseases : NMCD",
-      "date": "2026-08-05",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.numecd.2026.104955",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42624724/",
-      "doi_url": "https://doi.org/10.1016/j.numecd.2026.104955",
-      "pmc_url": "",
-      "areas": [
-        "Cardiovascular Health"
-      ],
-      "category_confidence": 13,
-      "evidence_type": "Other",
-      "evidence_type_it": "Altro",
-      "source": "PubMed",
-      "first_seen": "2026-12-09",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "42620129",
