@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T10:51:25+00:00",
+  "generated_at": "2026-12-10T18:08:27+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 3,
+  "auto_approved_count": 2,
   "excluded_count": 127,
   "records": [
     {
@@ -51,73 +51,6 @@
       "curation_status": "excluded-low-confidence"
     },
     {
-      "pmid": "43160509",
-      "title": "Quercetin and ketogenic diet ameliorate HFD-induced NAFLD with alterations in HDAC1 expression and autophagy-related markers.",
-      "authors": [
-        "Yousef EH",
-        "Eraky SM",
-        "Ramadan NM",
-        "A Sabry M",
-        "Hassan YF",
-        "Azzam MM",
-        "Mahmoud AM",
-        "Abo El-Magd NF"
-      ],
-      "journal": "Archives of biochemistry and biophysics",
-      "date": "2026-12-09",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.abb.2026.111089",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43160509/",
-      "doi_url": "https://doi.org/10.1016/j.abb.2026.111089",
-      "pmc_url": "",
-      "areas": [
-        "MASLD / Metabolic Liver Disease"
-      ],
-      "category_confidence": 9,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
-      "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
-      "pmid": "43161878",
-      "title": "Influence of nutritionally relevant carbohydrates on ketogenic effect induced by caprylic acid (C8:0) in humans: a randomized controlled double-blind single-center study in healthy adults (C8arbo II).",
-      "authors": [
-        "Frenser M",
-        "Fobker M",
-        "Feuerborn RA",
-        "Marquardt T",
-        "Fischer T"
-      ],
-      "journal": "Lipids in health and disease",
-      "date": "2026-12-08",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1186/s12944-026-03144-5",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43161878/",
-      "doi_url": "https://doi.org/10.1186/s12944-026-03144-5",
-      "pmc_url": "",
-      "areas": [
-        "Diabetes & Glucose Metabolism",
-        "Dyslipidemia & Lipid Metabolism",
-        "Medium-Chain Triglycerides (MCT)"
-      ],
-      "category_confidence": 2,
-      "evidence_type": "Randomized clinical trial",
-      "evidence_type_it": "Trial clinico randomizzato",
-      "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
       "pmid": "43139918",
       "title": "Author Correction: The tRNA methyltransferase Mettl1 governs ketogenesis through translational regulation and drives metabolic reprogramming in cardiomyocyte maturation.",
       "authors": [
@@ -158,6 +91,36 @@
       "curation_status": "excluded-low-confidence"
     },
     {
+      "pmid": "43164351",
+      "title": "The role of ketogenic diets in the nutritional management of cardiometabolic risk.",
+      "authors": [
+        "de Campos Zani SC",
+        "Richard C",
+        "Ussher JR"
+      ],
+      "journal": "Current opinion in clinical nutrition and metabolic care",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1097/MCO.0000000000001275",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164351/",
+      "doi_url": "https://doi.org/10.1097/MCO.0000000000001275",
+      "pmc_url": "",
+      "areas": [
+        "Diabetes & Glucose Metabolism",
+        "Obesity"
+      ],
+      "category_confidence": 2,
+      "evidence_type": "Review",
+      "evidence_type_it": "Revisione",
+      "source": "PubMed",
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
       "pmid": "43131623",
       "title": "A homogeneous electrochemical-colorimetric dual-mode detection chip for β-hydroxybutyrate in milk.",
       "authors": [
@@ -189,37 +152,6 @@
       "status": "new",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43162012",
-      "title": "Efficacy and safety of ketogenic diets with varying energy intake strategies on metabolic outcomes and clinical safety: A narrative review.",
-      "authors": [
-        "Dai M",
-        "Zhang S",
-        "Jiang B",
-        "Chen Q"
-      ],
-      "journal": "Asia Pacific journal of clinical nutrition",
-      "date": "2026-12",
-      "date_precision": "month",
-      "year": 2026,
-      "doi": "10.6133/apjcn.202612_35(6).0002",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43162012/",
-      "doi_url": "https://doi.org/10.6133/apjcn.202612_35(6).0002",
-      "pmc_url": "",
-      "areas": [
-        "Dyslipidemia & Lipid Metabolism",
-        "Obesity"
-      ],
-      "category_confidence": 3,
-      "evidence_type": "Review",
-      "evidence_type_it": "Revisione",
-      "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "43110174",
@@ -280,6 +212,79 @@
       "status": "new",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43164202",
+      "title": "Metabolic Regulation of Mouse Survival in Acute Radiation Syndrome by a Traditional Chinese Medicine Fufang Ejiao Jiang.",
+      "authors": [
+        "Zhang C",
+        "Guo Y",
+        "Chen X",
+        "Chen Z",
+        "Meng Q",
+        "Zheng D",
+        "Zhang S",
+        "Zhu WG",
+        "Yue Z"
+      ],
+      "journal": "Radiation research",
+      "date": "2026-11-25",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1667/RADE-26-00061.1",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164202/",
+      "doi_url": "https://doi.org/10.1667/RADE-26-00061.1",
+      "pmc_url": "",
+      "areas": [
+        "Other / General"
+      ],
+      "category_confidence": 1,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-10",
+      "status": "indexed",
+      "auto_eligible": false,
+      "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43164582",
+      "title": "Ambient Fine Particulate Matter Exacerbates Ketogenesis in a Mouse Model of Type 2 Diabetes.",
+      "authors": [
+        "Luo HH",
+        "Xie YT",
+        "Fang XY",
+        "Pan B",
+        "Xiao YL",
+        "Li JY",
+        "Hong XQ",
+        "Han DY",
+        "Tu WY",
+        "Kan HD",
+        "Xu YY",
+        "Chen RJ"
+      ],
+      "journal": "Biomedical and environmental sciences : BES",
+      "date": "2026-11-20",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3967/bes2026.059",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164582/",
+      "doi_url": "https://doi.org/10.3967/bes2026.059",
+      "pmc_url": "",
+      "areas": [
+        "Diabetes & Glucose Metabolism"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-10",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "43063882",
@@ -4250,39 +4255,6 @@
       "category_confidence": 1,
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
-      "source": "PubMed",
-      "first_seen": "2026-09-30",
-      "status": "indexed",
-      "auto_eligible": false,
-      "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "41597552",
-      "title": "Selected-Wavelength Illumination for Enhanced Hydrogen and Poly-β-hydroxybutyrate Production from Second Cheese Whey by Rhodopseudomonas palustris.",
-      "authors": [
-        "Bernabò L",
-        "Daly G",
-        "Galli V",
-        "Guerrini S",
-        "Viti C",
-        "Granchi L",
-        "Adessi A"
-      ],
-      "journal": "Microorganisms",
-      "date": "2025-12-22",
-      "date_precision": "day",
-      "year": 2025,
-      "doi": "10.3390/microorganisms14010032",
-      "pmc": "PMC12844077",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41597552/",
-      "doi_url": "https://doi.org/10.3390/microorganisms14010032",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844077/",
-      "areas": [
-        "Other / General"
-      ],
-      "category_confidence": 0,
-      "evidence_type": "Other",
-      "evidence_type_it": "Altro",
       "source": "PubMed",
       "first_seen": "2026-09-30",
       "status": "indexed",

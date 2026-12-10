@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T10:51:26+00:00",
+  "generated_at": "2026-12-10T18:08:27+00:00",
   "window_days": 90,
   "max_records": 100,
   "pubmed_records_fetched": 2000,
-  "relevant_records_after_filter": 1063,
+  "relevant_records_after_filter": 1064,
   "truncated": true,
   "source": "PubMed / NCBI E-utilities",
   "count": 100,
@@ -110,7 +110,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-09",
+      "first_seen": "2026-12-10",
       "status": "new"
     },
     {
@@ -235,6 +235,34 @@
       "evidence_type_it": "Altro",
       "source": "PubMed",
       "first_seen": "2026-12-05",
+      "status": "new"
+    },
+    {
+      "pmid": "43164351",
+      "title": "The role of ketogenic diets in the nutritional management of cardiometabolic risk.",
+      "authors": [
+        "de Campos Zani SC",
+        "Richard C",
+        "Ussher JR"
+      ],
+      "journal": "Current opinion in clinical nutrition and metabolic care",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1097/MCO.0000000000001275",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164351/",
+      "doi_url": "https://doi.org/10.1097/MCO.0000000000001275",
+      "pmc_url": "",
+      "areas": [
+        "Diabetes & Glucose Metabolism",
+        "Obesity"
+      ],
+      "category_confidence": 2,
+      "evidence_type": "Review",
+      "evidence_type_it": "Revisione",
+      "source": "PubMed",
+      "first_seen": "2026-12-10",
       "status": "new"
     },
     {
@@ -811,6 +839,39 @@
       "status": "new"
     },
     {
+      "pmid": "43164202",
+      "title": "Metabolic Regulation of Mouse Survival in Acute Radiation Syndrome by a Traditional Chinese Medicine Fufang Ejiao Jiang.",
+      "authors": [
+        "Zhang C",
+        "Guo Y",
+        "Chen X",
+        "Chen Z",
+        "Meng Q",
+        "Zheng D",
+        "Zhang S",
+        "Zhu WG",
+        "Yue Z"
+      ],
+      "journal": "Radiation research",
+      "date": "2026-11-25",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1667/RADE-26-00061.1",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164202/",
+      "doi_url": "https://doi.org/10.1667/RADE-26-00061.1",
+      "pmc_url": "",
+      "areas": [
+        "Other / General"
+      ],
+      "category_confidence": 1,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-10",
+      "status": "indexed"
+    },
+    {
       "pmid": "43094278",
       "title": "Current and emerging pharmacotherapy in infantile epileptic spasms syndrome.",
       "authors": [
@@ -1113,6 +1174,42 @@
       "category_confidence": 7,
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
+      "source": "PubMed",
+      "first_seen": "2026-12-10",
+      "status": "indexed"
+    },
+    {
+      "pmid": "43164582",
+      "title": "Ambient Fine Particulate Matter Exacerbates Ketogenesis in a Mouse Model of Type 2 Diabetes.",
+      "authors": [
+        "Luo HH",
+        "Xie YT",
+        "Fang XY",
+        "Pan B",
+        "Xiao YL",
+        "Li JY",
+        "Hong XQ",
+        "Han DY",
+        "Tu WY",
+        "Kan HD",
+        "Xu YY",
+        "Chen RJ"
+      ],
+      "journal": "Biomedical and environmental sciences : BES",
+      "date": "2026-11-20",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3967/bes2026.059",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43164582/",
+      "doi_url": "https://doi.org/10.3967/bes2026.059",
+      "pmc_url": "",
+      "areas": [
+        "Diabetes & Glucose Metabolism"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
       "first_seen": "2026-12-10",
       "status": "indexed"
@@ -3020,111 +3117,8 @@
       "source": "PubMed",
       "first_seen": "2026-12-10",
       "status": "indexed"
-    },
-    {
-      "pmid": "43001310",
-      "title": "Continuous ketone monitoring in inborn errors of metabolism.",
-      "authors": [
-        "Sikonja J",
-        "Janez A",
-        "Gregoric N",
-        "Battelino T",
-        "Groselj U"
-      ],
-      "journal": "Metabolism open",
-      "date": "2026-10-28",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.metop.2026.100517",
-      "pmc": "PMC13744896",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43001310/",
-      "doi_url": "https://doi.org/10.1016/j.metop.2026.100517",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13744896/",
-      "areas": [
-        "Other / General"
-      ],
-      "category_confidence": 1,
-      "evidence_type": "Clinical trial / intervention",
-      "evidence_type_it": "Trial clinico / intervento",
-      "source": "PubMed",
-      "first_seen": "2026-11-10",
-      "status": "indexed"
-    },
-    {
-      "pmid": "42992162",
-      "title": "Mediterranean-ketogenic vs. medium-chain triglyceride supplemented Mediterranean diet: Effects on the gut-brain-immune axis in Parkinson's disease.",
-      "authors": [
-        "Tosefsky K",
-        "Schaffner SL",
-        "Lam JST",
-        "Wang YN",
-        "Keymanesh S",
-        "Kuan AJ",
-        "Metcalfe-Roach A",
-        "Cirstea MS",
-        "Sacheli MA",
-        "Morelli TF",
-        "Yap M",
-        "Brigden O",
-        "Gill M",
-        "Cohen TR",
-        "Stukas S",
-        "Finlay BB",
-        "Appel-Cresswell S"
-      ],
-      "journal": "iScience",
-      "date": "2026-10-28",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.isci.2026.117981",
-      "pmc": "PMC13738181",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42992162/",
-      "doi_url": "https://doi.org/10.1016/j.isci.2026.117981",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13738181/",
-      "areas": [
-        "Inflammation & Immunometabolism",
-        "Medium-Chain Triglycerides (MCT)",
-        "Dyslipidemia & Lipid Metabolism"
-      ],
-      "category_confidence": 7,
-      "evidence_type": "Other",
-      "evidence_type_it": "Altro",
-      "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "indexed"
-    },
-    {
-      "pmid": "42985469",
-      "title": "Epigenetic Silencing of ZNF471 Contributes to Osimertinib Resistance in Lung Adenocarcinoma: β-Hydroxybutyrate Associates with ZNF471 Re-Expression and Reduced Resistance-Associated Phenotypes.",
-      "authors": [
-        "Feng D",
-        "Yan H",
-        "Ni Q",
-        "Peng Z",
-        "Xu X",
-        "Liang Y",
-        "Liu C"
-      ],
-      "journal": "Oncology research",
-      "date": "2026-10-28",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.32604/or.2026.087712",
-      "pmc": "PMC13732338",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42985469/",
-      "doi_url": "https://doi.org/10.32604/or.2026.087712",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732338/",
-      "areas": [
-        "Oncology & Cancer Metabolism"
-      ],
-      "category_confidence": 10,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
-      "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "indexed"
     }
   ],
-  "verified_at": "2026-12-10T10:51:26+00:00",
-  "content_updated_at": "2026-12-10T10:51:26+00:00"
+  "verified_at": "2026-12-10T18:08:27+00:00",
+  "content_updated_at": "2026-12-10T18:08:27+00:00"
 }
