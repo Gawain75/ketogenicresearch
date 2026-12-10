@@ -125,7 +125,8 @@
     "43142957",
     "43154887",
     "43158636",
-    "43160509"
+    "43160509",
+    "43164351"
   ],
   "failures": [
     {
@@ -1696,9 +1697,21 @@
       "at": "2026-12-10T10:58:03.482272+00:00",
       "stage": "generation",
       "error": "Groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m2v9fhzme29te5cqydhvxz4y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 10074, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "pmid": "43161945",
+      "at": "2026-12-10T18:12:25.103143+00:00",
+      "stage": "generation",
+      "error": "Groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m2v9fhzme29te5cqydhvxz4y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9228, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "pmid": "43161878",
+      "at": "2026-12-10T18:12:27.432634+00:00",
+      "stage": "generation",
+      "error": "Groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m2v9fhzme29te5cqydhvxz4y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8305, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
     }
   ],
-  "updated_at": "2026-12-10T10:59:24.593432+00:00",
+  "updated_at": "2026-12-10T18:13:48.277827+00:00",
   "source_unavailable_pmids": [
     "42642354",
     "42717355",
@@ -1719,7 +1732,7 @@
     "43149639"
   ],
   "last_run": {
-    "attempted_candidates": 2,
+    "attempted_candidates": 5,
     "published_articles": 1,
     "status": "published"
   }
