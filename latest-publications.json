@@ -1,13 +1,50 @@
 {
-  "generated_at": "2026-12-11T07:40:24+00:00",
+  "generated_at": "2026-12-11T19:31:37+00:00",
   "window_days": 90,
   "max_records": 100,
-  "pubmed_records_fetched": 2000,
-  "relevant_records_after_filter": 1064,
+  "pubmed_records_fetched": 2001,
+  "relevant_records_after_filter": 1065,
   "truncated": true,
   "source": "PubMed / NCBI E-utilities",
   "count": 100,
   "publications": [
+    {
+      "pmid": "43167560",
+      "title": "The Ketogenic Diet Promotes Periodontal Destruction by Triggering Streptococcus danieliae-Mediated CD4+ T-Cell Activation.",
+      "authors": [
+        "Gao B",
+        "Chen Y",
+        "Jiang Z",
+        "Zhao J",
+        "Gao N",
+        "Lai J",
+        "Wang Z",
+        "Zhang L",
+        "Gao Z",
+        "Wang Y",
+        "Xia H",
+        "Yang G",
+        "Cai W"
+      ],
+      "journal": "Journal of clinical periodontology",
+      "date": "2026-12-10",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1111/jcpe.70240",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167560/",
+      "doi_url": "https://doi.org/10.1111/jcpe.70240",
+      "pmc_url": "",
+      "areas": [
+        "Gut Microbiome"
+      ],
+      "category_confidence": 3,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-11",
+      "status": "new"
+    },
     {
       "pmid": "43166482",
       "title": "Radiotherapy-induced tumor β-hydroxybutyrate reprograms macrophages for antitumor immunity.",
@@ -78,10 +115,10 @@
       "date_precision": "day",
       "year": 2026,
       "doi": "10.1186/s40814-026-01984-7",
-      "pmc": "",
+      "pmc": "PMC13854046",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43161945/",
       "doi_url": "https://doi.org/10.1186/s40814-026-01984-7",
-      "pmc_url": "",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13854046/",
       "areas": [
         "Other / General"
       ],
@@ -215,10 +252,10 @@
       "date_precision": "day",
       "year": 2026,
       "doi": "10.1186/s12944-026-03144-5",
-      "pmc": "",
+      "pmc": "PMC13853808",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43161878/",
       "doi_url": "https://doi.org/10.1186/s12944-026-03144-5",
-      "pmc_url": "",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853808/",
       "areas": [
         "Diabetes & Glucose Metabolism",
         "Dyslipidemia & Lipid Metabolism",
@@ -349,7 +386,7 @@
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -609,10 +646,10 @@
       "date_precision": "month",
       "year": 2026,
       "doi": "10.6133/apjcn.202612_35(6).0002",
-      "pmc": "",
+      "pmc": "PMC13852616",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43162012/",
       "doi_url": "https://doi.org/10.6133/apjcn.202612_35(6).0002",
-      "pmc_url": "",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852616/",
       "areas": [
         "Dyslipidemia & Lipid Metabolism",
         "Obesity"
@@ -1258,7 +1295,7 @@
       "areas": [
         "Oncology & Cancer Metabolism"
       ],
-      "category_confidence": 7,
+      "category_confidence": 10,
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
@@ -1298,7 +1335,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -3118,33 +3155,8 @@
       "source": "PubMed",
       "first_seen": "2026-12-11",
       "status": "indexed"
-    },
-    {
-      "pmid": "42956143",
-      "title": "Kennedy rejects NIH director's pick for mental health institute.",
-      "authors": [
-        "Kaiser J"
-      ],
-      "journal": "Science (New York, N.Y.)",
-      "date": "2026-10-29",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1126/science.aen6354",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42956143/",
-      "doi_url": "https://doi.org/10.1126/science.aen6354",
-      "pmc_url": "",
-      "areas": [
-        "Psychiatry & Mental Health"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Other",
-      "evidence_type_it": "Altro",
-      "source": "PubMed",
-      "first_seen": "2026-12-11",
-      "status": "indexed"
     }
   ],
-  "verified_at": "2026-12-11T07:40:24+00:00",
-  "content_updated_at": "2026-12-11T07:40:24+00:00"
+  "verified_at": "2026-12-11T19:31:37+00:00",
+  "content_updated_at": "2026-12-11T19:31:37+00:00"
 }
