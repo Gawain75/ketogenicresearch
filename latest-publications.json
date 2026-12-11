@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:08:27+00:00",
+  "generated_at": "2026-12-11T07:40:24+00:00",
   "window_days": 90,
   "max_records": 100,
   "pubmed_records_fetched": 2000,
@@ -8,6 +8,48 @@
   "source": "PubMed / NCBI E-utilities",
   "count": 100,
   "publications": [
+    {
+      "pmid": "43166482",
+      "title": "Radiotherapy-induced tumor β-hydroxybutyrate reprograms macrophages for antitumor immunity.",
+      "authors": [
+        "Li M",
+        "Xu Q",
+        "Liu L",
+        "Zheng L",
+        "Kang D",
+        "Sun R",
+        "Cheng C",
+        "Xu K",
+        "Zhang L",
+        "Zou Z",
+        "Han C",
+        "Zhang P",
+        "Huang C",
+        "Ren J",
+        "Tao K",
+        "Wang H",
+        "Lin Z",
+        "Zhang T"
+      ],
+      "journal": "Cell metabolism",
+      "date": "2026-12-10",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.cmet.2026.11.010",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43166482/",
+      "doi_url": "https://doi.org/10.1016/j.cmet.2026.11.010",
+      "pmc_url": "",
+      "areas": [
+        "Oncology & Cancer Metabolism"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Other",
+      "evidence_type_it": "Altro",
+      "source": "PubMed",
+      "first_seen": "2026-12-11",
+      "status": "new"
+    },
     {
       "pmid": "43161945",
       "title": "Dietary Interventions during Living Kidney Donations (DILKID)-an open-label, randomized controlled pilot trial study protocol.",
@@ -51,13 +93,58 @@
       "status": "new"
     },
     {
+      "pmid": "43165432",
+      "title": "PARP1 β-hydroxybutyrylation drives hepatocellular carcinoma progression and therapeutic resistance.",
+      "authors": [
+        "Chen G",
+        "Guan Q",
+        "Zhang E",
+        "Xu X",
+        "Dong J",
+        "Wang B",
+        "He J",
+        "Yan H",
+        "Ji Z",
+        "Li B",
+        "Zhang Y",
+        "Li J",
+        "Lu Y",
+        "Zhu M",
+        "Geng L",
+        "Qiu J",
+        "Ge S",
+        "Zhou R",
+        "Li F",
+        "Zhang Z",
+        "Sun B"
+      ],
+      "journal": "Cell reports",
+      "date": "2026-12-09",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.celrep.2026.118483",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43165432/",
+      "doi_url": "https://doi.org/10.1016/j.celrep.2026.118483",
+      "pmc_url": "",
+      "areas": [
+        "Oncology & Cancer Metabolism"
+      ],
+      "category_confidence": 8,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-11",
+      "status": "new"
+    },
+    {
       "pmid": "43160509",
       "title": "Quercetin and ketogenic diet ameliorate HFD-induced NAFLD with alterations in HDAC1 expression and autophagy-related markers.",
       "authors": [
         "Yousef EH",
         "Eraky SM",
         "Ramadan NM",
-        "A Sabry M",
+        "Sabry MA",
         "Hassan YF",
         "Azzam MM",
         "Mahmoud AM",
@@ -79,7 +166,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -110,7 +197,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -141,7 +228,7 @@
       "evidence_type": "Randomized clinical trial",
       "evidence_type_it": "Trial clinico randomizzato",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -170,7 +257,7 @@
       "evidence_type": "Observational human study",
       "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -196,7 +283,7 @@
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -293,7 +380,7 @@
       "evidence_type": "Case report / case series",
       "evidence_type_it": "Case report / case series",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -325,7 +412,7 @@
       "evidence_type": "Observational human study",
       "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -358,7 +445,7 @@
       "evidence_type": "Observational human study",
       "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -384,7 +471,7 @@
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -411,7 +498,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -441,7 +528,7 @@
       "evidence_type": "Case report / case series",
       "evidence_type_it": "Case report / case series",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -505,7 +592,7 @@
       "evidence_type": "Observational human study",
       "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -534,7 +621,7 @@
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -562,7 +649,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -600,7 +687,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -629,7 +716,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -661,7 +748,7 @@
       "evidence_type": "Observational human study",
       "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "new"
     },
     {
@@ -761,8 +848,8 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "new"
+      "first_seen": "2026-12-11",
+      "status": "indexed"
     },
     {
       "pmid": "43110772",
@@ -794,8 +881,8 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "new"
+      "first_seen": "2026-12-11",
+      "status": "indexed"
     },
     {
       "pmid": "43097893",
@@ -835,8 +922,8 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "new"
+      "first_seen": "2026-12-11",
+      "status": "indexed"
     },
     {
       "pmid": "43164202",
@@ -893,7 +980,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -930,7 +1017,7 @@
       "evidence_type": "Randomized clinical trial",
       "evidence_type_it": "Trial clinico randomizzato",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -961,7 +1048,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -994,7 +1081,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1028,7 +1115,7 @@
       "evidence_type": "Guideline / consensus",
       "evidence_type_it": "Linea guida / consensus",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1055,7 +1142,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1085,7 +1172,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1116,7 +1203,7 @@
       "evidence_type": "Observational human study",
       "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1143,7 +1230,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1175,7 +1262,7 @@
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1243,7 +1330,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1269,7 +1356,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1306,7 +1393,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1340,7 +1427,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1383,7 +1470,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1418,7 +1505,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1445,7 +1532,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1502,7 +1589,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1558,7 +1645,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1589,7 +1676,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1618,7 +1705,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1646,7 +1733,7 @@
       "evidence_type": "Randomized clinical trial",
       "evidence_type_it": "Trial clinico randomizzato",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1676,7 +1763,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1717,7 +1804,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1753,7 +1840,7 @@
       "evidence_type": "Observational human study",
       "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1798,7 +1885,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1851,7 +1938,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1880,7 +1967,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1913,7 +2000,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1939,7 +2026,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -1972,7 +2059,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2002,7 +2089,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2033,7 +2120,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2059,7 +2146,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2087,7 +2174,7 @@
       "evidence_type": "Case report / case series",
       "evidence_type_it": "Case report / case series",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2114,7 +2201,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2140,7 +2227,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2195,7 +2282,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2224,7 +2311,7 @@
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2260,7 +2347,7 @@
       "evidence_type": "Randomized clinical trial",
       "evidence_type_it": "Trial clinico randomizzato",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2325,7 +2412,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2352,7 +2439,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2413,7 +2500,7 @@
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2439,7 +2526,7 @@
       "evidence_type": "Case report / case series",
       "evidence_type_it": "Case report / case series",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2466,7 +2553,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2496,7 +2583,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2523,7 +2610,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2584,7 +2671,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2613,7 +2700,7 @@
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2671,7 +2758,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2712,7 +2799,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2769,7 +2856,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2797,7 +2884,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2860,7 +2947,7 @@
       "evidence_type": "Clinical trial / intervention",
       "evidence_type_it": "Trial clinico / intervento",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2914,7 +3001,7 @@
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2944,7 +3031,7 @@
       "evidence_type": "Preclinical / mechanistic",
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -2973,7 +3060,7 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -3029,7 +3116,7 @@
       "evidence_type": "Systematic review / meta-analysis",
       "evidence_type_it": "Revisione sistematica / meta-analisi",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     },
     {
@@ -3054,71 +3141,10 @@
       "evidence_type": "Other",
       "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "indexed"
-    },
-    {
-      "pmid": "42954816",
-      "title": "Clinical, metabolic, dermoscopic, and reflectance confocal microscopy features of prurigo pigmentosa: a retrospective case series.",
-      "authors": [
-        "Tan MJ",
-        "Chang XL",
-        "Wang SN",
-        "Wang F",
-        "Zhang WY",
-        "Xiao-Hong L",
-        "Qiang D",
-        "Tao Y",
-        "He CF"
-      ],
-      "journal": "Annals of medicine",
-      "date": "2026-10-29",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1080/07853890.2026.2751276",
-      "pmc": "PMC13721801",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42954816/",
-      "doi_url": "https://doi.org/10.1080/07853890.2026.2751276",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721801/",
-      "areas": [
-        "Keto Rash / Prurigo Pigmentosa",
-        "Diabetes & Glucose Metabolism"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Case report / case series",
-      "evidence_type_it": "Case report / case series",
-      "source": "PubMed",
-      "first_seen": "2026-12-10",
-      "status": "indexed"
-    },
-    {
-      "pmid": "42952324",
-      "title": "Energetic metabolism in bipolar disorder: from markers to precision therapeutics.",
-      "authors": [
-        "Malewska-Kasprzak M",
-        "Dmitrzak-Weglarz M",
-        "Rybakowski F"
-      ],
-      "journal": "Acta neuropsychiatrica",
-      "date": "2026-10-29",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1017/neu.2026.10101",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42952324/",
-      "doi_url": "https://doi.org/10.1017/neu.2026.10101",
-      "pmc_url": "",
-      "areas": [
-        "Psychiatry & Mental Health"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Systematic review / meta-analysis",
-      "evidence_type_it": "Revisione sistematica / meta-analisi",
-      "source": "PubMed",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
       "status": "indexed"
     }
   ],
-  "verified_at": "2026-12-10T18:08:27+00:00",
-  "content_updated_at": "2026-12-10T18:08:27+00:00"
+  "verified_at": "2026-12-11T07:40:24+00:00",
+  "content_updated_at": "2026-12-11T07:40:24+00:00"
 }
