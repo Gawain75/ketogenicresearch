@@ -1,50 +1,11 @@
 {
-  "generated_at": "2026-12-11T19:31:37+00:00",
+  "generated_at": "2026-12-12T18:10:19+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 1,
+  "auto_approved_count": 6,
   "excluded_count": 124,
   "records": [
-    {
-      "pmid": "43167560",
-      "title": "The Ketogenic Diet Promotes Periodontal Destruction by Triggering Streptococcus danieliae-Mediated CD4+ T-Cell Activation.",
-      "authors": [
-        "Gao B",
-        "Chen Y",
-        "Jiang Z",
-        "Zhao J",
-        "Gao N",
-        "Lai J",
-        "Wang Z",
-        "Zhang L",
-        "Gao Z",
-        "Wang Y",
-        "Xia H",
-        "Yang G",
-        "Cai W"
-      ],
-      "journal": "Journal of clinical periodontology",
-      "date": "2026-12-10",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1111/jcpe.70240",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167560/",
-      "doi_url": "https://doi.org/10.1111/jcpe.70240",
-      "pmc_url": "",
-      "areas": [
-        "Gut Microbiome"
-      ],
-      "category_confidence": 3,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
-      "source": "PubMed",
-      "first_seen": "2026-12-11",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
     {
       "pmid": "43161945",
       "title": "Dietary Interventions during Living Kidney Donations (DILKID)-an open-label, randomized controlled pilot trial study protocol.",
@@ -88,6 +49,71 @@
       "status": "new",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43175082",
+      "title": "Diet and Colorectal Cancer: Risk, Prognosis and Nutritional Management-A Narrative Review.",
+      "authors": [
+        "Decyk A",
+        "Özkan AR",
+        "Rogowska A",
+        "Kot B",
+        "Charuta A",
+        "Dinçoğlu AH",
+        "Kiliszczyk A",
+        "Paziewska A"
+      ],
+      "journal": "Nutrients",
+      "date": "2026-12-07",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3390/nu18234117",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43175082/",
+      "doi_url": "https://doi.org/10.3390/nu18234117",
+      "pmc_url": "",
+      "areas": [
+        "Oncology & Cancer Metabolism"
+      ],
+      "category_confidence": 6,
+      "evidence_type": "Systematic review / meta-analysis",
+      "evidence_type_it": "Revisione sistematica / meta-analisi",
+      "source": "PubMed",
+      "first_seen": "2026-12-12",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43175070",
+      "title": "Day-to-Day β-Hydroxybutyrate Variability in Premenopausal Women on Ketogenic Diets: Associations with Energy Prescription and Reproductive State.",
+      "authors": [
+        "Kackley ML",
+        "Chebbi A",
+        "Volek J",
+        "Sapper TN",
+        "Kang R"
+      ],
+      "journal": "Nutrients",
+      "date": "2026-12-06",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3390/nu18234106",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43175070/",
+      "doi_url": "https://doi.org/10.3390/nu18234106",
+      "pmc_url": "",
+      "areas": [
+        "Reproduction & Fertility"
+      ],
+      "category_confidence": 6,
+      "evidence_type": "Other",
+      "evidence_type_it": "Altro",
+      "source": "PubMed",
+      "first_seen": "2026-12-12",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "43139918",
@@ -163,6 +189,36 @@
       "curation_status": "excluded-low-confidence"
     },
     {
+      "pmid": "43175005",
+      "title": "Metabolic Reprogramming and the Ketogenic Diet in Cancer: Biochemical Mechanisms, Cancer Heterogeneity, and Clinical Translation.",
+      "authors": [
+        "Codini M",
+        "Manuali E",
+        "Beccari T",
+        "Ceccarini MR"
+      ],
+      "journal": "Nutrients",
+      "date": "2026-11-30",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3390/nu18234039",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43175005/",
+      "doi_url": "https://doi.org/10.3390/nu18234039",
+      "pmc_url": "",
+      "areas": [
+        "Oncology & Cancer Metabolism"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-12",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
       "pmid": "43110174",
       "title": "Why are ketones therapeutically beneficial in brain disorders? Insights from their important physiological role in normal brain development.",
       "authors": [
@@ -218,7 +274,7 @@
       "evidence_type_it": "Altro",
       "source": "PubMed",
       "first_seen": "2026-11-28",
-      "status": "new",
+      "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
     },
@@ -256,6 +312,99 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43174883",
+      "title": "Nutrition and Autism Spectrum Disorder: A Narrative Review of Dietary and Nutrient-Based Interventions in the Context of the Gut-Brain Axis.",
+      "authors": [
+        "Zaitone SA",
+        "Alharbi JM",
+        "Aljohni RO",
+        "Alamiri RF",
+        "Alaydaa LF",
+        "Alshammari SA",
+        "AlBishi LA",
+        "Eltrawy AH",
+        "El-Sayed RM"
+      ],
+      "journal": "Nutrients",
+      "date": "2026-11-24",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3390/nu18233916",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43174883/",
+      "doi_url": "https://doi.org/10.3390/nu18233916",
+      "pmc_url": "",
+      "areas": [
+        "Autism Spectrum Disorder"
+      ],
+      "category_confidence": 6,
+      "evidence_type": "Review",
+      "evidence_type_it": "Revisione",
+      "source": "PubMed",
+      "first_seen": "2026-12-12",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43174870",
+      "title": "Targeting the Tumor-Host Metabolic Ecosystem: The Emerging Role of Diet and Exercise in Cancer Metabolic Regulation.",
+      "authors": [
+        "Wei Y",
+        "Wang X",
+        "Guo D",
+        "Jin K"
+      ],
+      "journal": "Nutrients",
+      "date": "2026-11-22",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3390/nu18233903",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43174870/",
+      "doi_url": "https://doi.org/10.3390/nu18233903",
+      "pmc_url": "",
+      "areas": [
+        "Oncology & Cancer Metabolism"
+      ],
+      "category_confidence": 12,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-12",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43174854",
+      "title": "Beyond Weight Loss: Diets and Incretin-Based Therapy in MASH-A Mechanistic and Clinical Commentary from the Editor.",
+      "authors": [
+        "Guéant JL"
+      ],
+      "journal": "Nutrients",
+      "date": "2026-11-21",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3390/nu18233887",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43174854/",
+      "doi_url": "https://doi.org/10.3390/nu18233887",
+      "pmc_url": "",
+      "areas": [
+        "Obesity",
+        "MASLD / Metabolic Liver Disease"
+      ],
+      "category_confidence": 8,
+      "evidence_type": "Randomized clinical trial",
+      "evidence_type_it": "Trial clinico randomizzato",
+      "source": "PubMed",
+      "first_seen": "2026-12-12",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "43063882",
@@ -300,10 +449,10 @@
       "date_precision": "day",
       "year": 2026,
       "doi": "10.1016/j.molmet.2026.102473",
-      "pmc": "",
+      "pmc": "PMC13854718",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43044761/",
       "doi_url": "https://doi.org/10.1016/j.molmet.2026.102473",
-      "pmc_url": "",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13854718/",
       "areas": [
         "Other / General"
       ],
@@ -824,7 +973,7 @@
     },
     {
       "pmid": "42994112",
-      "title": "Dihydrolipoamide S-Acetyltransferase Deficiency as an Under-Recognized, Treatable Cause of Paroxysmal Dystonia: A Case Series and Review of Literature.",
+      "title": "Dihydrolipoamide S-Acetyltransferase Deficiency as an Under-Recognized, Treatable Cause of Paroxysmal Dystonia: A Case Series.",
       "authors": [
         "Gupta J",
         "Chowdhury SR",
@@ -1025,10 +1174,10 @@
       "date_precision": "day",
       "year": 2026,
       "doi": "10.1186/s40795-026-01493-z",
-      "pmc": "",
+      "pmc": "PMC13857390",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167904/",
       "doi_url": "https://doi.org/10.1186/s40795-026-01493-z",
-      "pmc_url": "",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857390/",
       "areas": [
         "Other / General"
       ],
