@@ -1,13 +1,13 @@
 {
-  "library_cards_with_pmid": 12901,
+  "library_cards_with_pmid": 12903,
   "pmid_attributes_inferred_from_pubmed_links": 0,
-  "unique_pmids_checked": 9161,
-  "verified_pmcid_available": 5801,
-  "pmc_fulltext_links_added": 52,
-  "pmc_pdf_links_added": 53,
+  "unique_pmids_checked": 9162,
+  "verified_pmcid_available": 5811,
+  "pmc_fulltext_links_added": 8,
+  "pmc_pdf_links_added": 10,
   "publisher_oa_new_lookups": 300,
-  "publisher_fulltext_links_added": 17,
-  "publisher_pdf_links_added": 21,
-  "publisher_oa_cache_entries": 5181,
+  "publisher_fulltext_links_added": 7,
+  "publisher_pdf_links_added": 8,
+  "publisher_oa_cache_entries": 5205,
   "policy": "PMC remains authoritative when available. When PMCID is absent, OpenAlex OA metadata is checked first. For explicitly open-access works whose PDF is not yet indexed by OpenAlex, the publisher landing page is inspected for scholarly PDF metadata and verified direct PDF links. Cached OA records without a PDF are refreshed on later runs."
 }
