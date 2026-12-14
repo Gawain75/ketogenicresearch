@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:57:33+00:00",
+  "generated_at": "2026-12-14T19:12:32+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
@@ -854,42 +854,6 @@
       "curation_status": "excluded-low-confidence"
     },
     {
-      "pmid": "42994112",
-      "title": "Dihydrolipoamide S-Acetyltransferase Deficiency as an Under-Recognized, Treatable Cause of Paroxysmal Dystonia: A Case Series.",
-      "authors": [
-        "Gupta J",
-        "Chowdhury SR",
-        "Choudhary R",
-        "Dabhade E",
-        "Pareek S",
-        "Gupta A",
-        "Nayal L",
-        "Aggarwal B",
-        "Ramprasad V",
-        "Sitaraman S"
-      ],
-      "journal": "Pediatric neurology",
-      "date": "2026-10-16",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.pediatrneurol.2026.10.010",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42994112/",
-      "doi_url": "https://doi.org/10.1016/j.pediatrneurol.2026.10.010",
-      "pmc_url": "",
-      "areas": [
-        "Pyruvate Dehydrogenase Deficiency"
-      ],
-      "category_confidence": 2,
-      "evidence_type": "Case report / case series",
-      "evidence_type_it": "Case report / case series",
-      "source": "PubMed",
-      "first_seen": "2026-11-07",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
       "pmid": "42890883",
       "title": "Ketogenic diet in treating NADH accumulation caused by complex I dysfunction: the metabolic wisdom of \"dredging, not repairing\".",
       "authors": [
@@ -1006,6 +970,37 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43181489",
+      "title": "A comparative analysis of cardiometabolic outcomes across different ketogenic diet regimens in type 2 diabetes mellitus.",
+      "authors": [
+        "Grabia-Lis M",
+        "Niksa O",
+        "Młynarczyk J",
+        "Socha K",
+        "Markiewicz-Żukowska R"
+      ],
+      "journal": "Nutrition & diabetes",
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1038/s41387-026-00469-z",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43181489/",
+      "doi_url": "https://doi.org/10.1038/s41387-026-00469-z",
+      "pmc_url": "",
+      "areas": [
+        "Diabetes & Glucose Metabolism"
+      ],
+      "category_confidence": 8,
+      "evidence_type": "Clinical trial / intervention",
+      "evidence_type_it": "Trial clinico / intervento",
+      "source": "PubMed",
+      "first_seen": "2026-12-14",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "43054844",
