@@ -1,7 +1,7 @@
 // Ketogenic Research — V70 recovery script
 
 const KR_LIBRARY_STATS = {
-  publications: 9252,
+  publications: 9251,
   clinicalAreas: 54
 };
 
