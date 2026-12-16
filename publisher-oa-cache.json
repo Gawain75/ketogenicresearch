@@ -15329,7 +15329,7 @@
     "is_oa": true,
     "oa_status": "hybrid",
     "landing_page_url": "https://doi.org/10.1016/j.jaut.2026.103562",
-    "pdf_url": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0896841126000405/pdf",
     "license": "cc-by",
     "source": "openalex"
   },
@@ -46671,6 +46671,19 @@
     "source": "openalex"
   },
   "10.1080/00325481.2026.2760629": {
+    "error": "HTTP Error 404: Not Found",
+    "checked": true
+  },
+  "10.1016/j.foodres.2026.121345": {
+    "checked": true,
+    "is_oa": false,
+    "oa_status": "closed",
+    "landing_page_url": null,
+    "pdf_url": null,
+    "license": "closed",
+    "source": "openalex"
+  },
+  "10.1002/epi4.70384": {
     "error": "HTTP Error 404: Not Found",
     "checked": true
   }
