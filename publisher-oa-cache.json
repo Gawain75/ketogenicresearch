@@ -13448,7 +13448,7 @@
     "is_oa": true,
     "oa_status": "hybrid",
     "landing_page_url": "https://doi.org/10.1016/j.nut.2024.112420",
-    "pdf_url": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0899900724000704/pdf",
     "license": "cc-by",
     "source": "openalex"
   },
@@ -37909,7 +37909,7 @@
     "is_oa": true,
     "oa_status": "gold",
     "landing_page_url": "https://doi.org/10.1016/j.adcanc.2023.100093",
-    "pdf_url": null,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2667394023000072/pdf",
     "license": "cc-by-nc-nd",
     "source": "openalex"
   },
@@ -46686,5 +46686,14 @@
   "10.1002/epi4.70384": {
     "error": "HTTP Error 404: Not Found",
     "checked": true
+  },
+  "10.1002/alz71965_010984": {
+    "checked": true,
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "landing_page_url": "https://doi.org/10.1002/alz71965_010984",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz71965_010984",
+    "license": "cc-by",
+    "source": "openalex"
   }
 }
