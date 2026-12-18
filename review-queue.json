@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T09:48:05+00:00",
+  "generated_at": "2026-12-18T09:34:37+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 0,
+  "auto_approved_count": 1,
   "excluded_count": 125,
   "records": [
     {
@@ -115,6 +115,39 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43203598",
+      "title": "Abstract Supplement: Clinical Manifestations.",
+      "authors": [
+        "Sheffler JL",
+        "Patoine C",
+        "Frederic N",
+        "Caimary VG",
+        "Sims T",
+        "Meng Z",
+        "Nagpal R"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "date": "2026-12",
+      "date_precision": "month",
+      "year": 2026,
+      "doi": "10.1002/alz71967_007179",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43203598/",
+      "doi_url": "https://doi.org/10.1002/alz71967_007179",
+      "pmc_url": "",
+      "areas": [
+        "Supplementation & Nutraceuticals"
+      ],
+      "category_confidence": 6,
+      "evidence_type": "Randomized clinical trial",
+      "evidence_type_it": "Trial clinico randomizzato",
+      "source": "PubMed",
+      "first_seen": "2026-12-18",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "43139918",
