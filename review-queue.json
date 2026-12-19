@@ -1,11 +1,43 @@
 {
-  "generated_at": "2026-12-18T09:34:37+00:00",
+  "generated_at": "2026-12-19T09:11:43+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
   "auto_approved_count": 1,
-  "excluded_count": 125,
+  "excluded_count": 126,
   "records": [
+    {
+      "pmid": "43211462",
+      "title": "Assessment of cardiovascular risk markers in adults with epilepsy on a modified Atkins diet: A one-year prospective study.",
+      "authors": [
+        "Huerta N",
+        "Vizthum D",
+        "Lu A",
+        "Henry-Barron BJ",
+        "Cervenka MC",
+        "McDonald TJW"
+      ],
+      "journal": "Seizure",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.seizure.2026.12.018",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43211462/",
+      "doi_url": "https://doi.org/10.1016/j.seizure.2026.12.018",
+      "pmc_url": "",
+      "areas": [
+        "Cardiovascular Health"
+      ],
+      "category_confidence": 12,
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
+      "source": "PubMed",
+      "first_seen": "2026-12-19",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
     {
       "pmid": "43178093",
       "title": "Ketogenic Diet Alleviates Aβ-Induced Neuronal Injury by Attenuating Oxidative Stress via the SIRT1/PPARγ/Nrf2 Pathway.",
@@ -115,39 +147,6 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43203598",
-      "title": "Abstract Supplement: Clinical Manifestations.",
-      "authors": [
-        "Sheffler JL",
-        "Patoine C",
-        "Frederic N",
-        "Caimary VG",
-        "Sims T",
-        "Meng Z",
-        "Nagpal R"
-      ],
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "date_precision": "month",
-      "year": 2026,
-      "doi": "10.1002/alz71967_007179",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43203598/",
-      "doi_url": "https://doi.org/10.1002/alz71967_007179",
-      "pmc_url": "",
-      "areas": [
-        "Supplementation & Nutraceuticals"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Randomized clinical trial",
-      "evidence_type_it": "Trial clinico randomizzato",
-      "source": "PubMed",
-      "first_seen": "2026-12-18",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "43139918",
@@ -282,6 +281,35 @@
       "evidence_type_it": "Altro",
       "source": "PubMed",
       "first_seen": "2026-11-28",
+      "status": "indexed",
+      "auto_eligible": false,
+      "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43208291",
+      "title": "Detection of Ketone Bodies by Cost-Effective Polymers-Coated Patch from Surrogate Matrix of Urine.",
+      "authors": [
+        "Kulkarni SV",
+        "Handattu K",
+        "Ghosh C"
+      ],
+      "journal": "ACS omega",
+      "date": "2026-11-26",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1021/acsomega.6c10239",
+      "pmc": "PMC13878697",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43208291/",
+      "doi_url": "https://doi.org/10.1021/acsomega.6c10239",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13878697/",
+      "areas": [
+        "Other / General"
+      ],
+      "category_confidence": 1,
+      "evidence_type": "Other",
+      "evidence_type_it": "Altro",
+      "source": "PubMed",
+      "first_seen": "2026-12-19",
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
