@@ -2007,9 +2007,40 @@
       "at": "2026-12-19T09:42:44.836886+00:00",
       "stage": "generation",
       "error": "Groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m2v9fhzme29te5cqydhvxz4y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8720, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "pmid": "43214363",
+      "at": "2026-12-20T09:28:21.738822+00:00",
+      "stage": "verification",
+      "issues": [
+        "The draft states that \"Six trials met the inclusion criteria for efficacy assessment,\" but the source material describes only three placebo‑controlled trials in Parkinson disease, one probiotic trial in Alzheimer disease, and one small dietary crossover trial, totaling five trials.",
+        "The draft repeats quantitative detail (e.g., number of trials) without direct support from the source.",
+        "All section headings match the required structure, but the unsupported claim about the number of trials is a factual error."
+      ],
+      "unsupported_claims": [
+        "Six trials met the inclusion criteria for efficacy assessment."
+      ]
+    },
+    {
+      "pmid": "43178093",
+      "at": "2026-12-20T09:28:22.455216+00:00",
+      "stage": "generation",
+      "error": "Groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m2v9fhzme29te5cqydhvxz4y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8232, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "pmid": "43161878",
+      "at": "2026-12-20T09:28:24.015436+00:00",
+      "stage": "generation",
+      "error": "Groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m2v9fhzme29te5cqydhvxz4y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8530, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "pmid": "43175070",
+      "at": "2026-12-20T09:28:24.556533+00:00",
+      "stage": "generation",
+      "error": "Groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m2v9fhzme29te5cqydhvxz4y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8769, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
     }
   ],
-  "updated_at": "2026-12-19T09:42:44.836948+00:00",
+  "updated_at": "2026-12-20T09:28:24.556597+00:00",
   "source_unavailable_pmids": [
     "42642354",
     "42717355",
@@ -2030,7 +2061,7 @@
     "43149639"
   ],
   "last_run": {
-    "attempted_candidates": 4,
+    "attempted_candidates": 5,
     "published_articles": 0,
     "status": "no_article_published"
   }
