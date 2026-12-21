@@ -1,40 +1,74 @@
 {
-  "generated_at": "2026-12-20T09:21:33+00:00",
+  "generated_at": "2026-12-21T10:32:32+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 4,
-  "excluded_count": 127,
+  "auto_approved_count": 1,
+  "excluded_count": 128,
   "records": [
     {
-      "pmid": "43214363",
-      "title": "Diet and Gut Microbiome Interventions Versus Placebo, Usual Care, or Active Comparators for Bowel and Neurological Outcomes in Parkinson and Alzheimer Disease: A Narrative Review.",
+      "pmid": "43217861",
+      "title": "Meal-related interictal epileptiform discharge fluctuations in ketogenic-diet-treated GLUT1 deficiency syndrome: an exploratory prospective observational study.",
       "authors": [
-        "Biswas K",
-        "Sen SS"
+        "Pescaru G",
+        "Cazacu C",
+        "Bârcă D",
+        "Sandu C",
+        "Severin E",
+        "Craiu D"
       ],
-      "journal": "Cureus",
-      "date": "2026-12-18",
+      "journal": "Brain & development",
+      "date": "2026-12-20",
       "date_precision": "day",
       "year": 2026,
-      "doi": "10.7759/cureus.121370",
-      "pmc": "PMC13882998",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43214363/",
-      "doi_url": "https://doi.org/10.7759/cureus.121370",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882998/",
+      "doi": "10.1016/j.braindev.2026.104635",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43217861/",
+      "doi_url": "https://doi.org/10.1016/j.braindev.2026.104635",
+      "pmc_url": "",
       "areas": [
-        "Gut Microbiome",
-        "Alzheimer’s Disease",
-        "Parkinson’s Disease"
+        "GLUT1 Deficiency Syndrome"
       ],
       "category_confidence": 7,
-      "evidence_type": "Clinical trial / intervention",
-      "evidence_type_it": "Trial clinico / intervento",
+      "evidence_type": "Observational human study",
+      "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-20",
+      "first_seen": "2026-12-21",
       "status": "new",
       "auto_eligible": true,
       "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43217865",
+      "title": "Response of bovine endometrium to stimulation with β-hydroxybutyrate in the absence or presence of interferon-tau.",
+      "authors": [
+        "Mendina GR",
+        "Meikle A",
+        "Souza ACC",
+        "Bentancur O",
+        "Browne JA",
+        "Lonergan P"
+      ],
+      "journal": "Theriogenology",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.theriogenology.2026.118399",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43217865/",
+      "doi_url": "https://doi.org/10.1016/j.theriogenology.2026.118399",
+      "pmc_url": "",
+      "areas": [
+        "Other / General"
+      ],
+      "category_confidence": 1,
+      "evidence_type": "Other",
+      "evidence_type_it": "Altro",
+      "source": "PubMed",
+      "first_seen": "2026-12-21",
+      "status": "new",
+      "auto_eligible": false,
+      "curation_status": "excluded-low-confidence"
     },
     {
       "pmid": "43178093",
@@ -145,109 +179,6 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43215570",
-      "title": "Abstract Supplement: Public Health.",
-      "authors": [
-        "Neth BJ",
-        "Huynh K",
-        "Wang T",
-        "Meikle PJ",
-        "Kaddurah-Daouk RK",
-        "Craft S"
-      ],
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "date_precision": "month",
-      "year": 2026,
-      "doi": "10.1002/alz71970_004165",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43215570/",
-      "doi_url": "https://doi.org/10.1002/alz71970_004165",
-      "pmc_url": "",
-      "areas": [
-        "Supplementation & Nutraceuticals",
-        "Alzheimer’s Disease"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Other",
-      "evidence_type_it": "Altro",
-      "source": "PubMed",
-      "first_seen": "2026-12-20",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
-      "pmid": "43213051",
-      "title": "Abstract Supplement: Drug Development.",
-      "authors": [
-        "Tagraf B",
-        "Kaygusuz D",
-        "Yerlikaya D",
-        "Oğul ÖE",
-        "Hanoğlu L"
-      ],
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "date_precision": "month",
-      "year": 2026,
-      "doi": "10.1002/alz71969_000577",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43213051/",
-      "doi_url": "https://doi.org/10.1002/alz71969_000577",
-      "pmc_url": "",
-      "areas": [
-        "Supplementation & Nutraceuticals",
-        "Diabetes & Glucose Metabolism"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Randomized clinical trial",
-      "evidence_type_it": "Trial clinico randomizzato",
-      "source": "PubMed",
-      "first_seen": "2026-12-20",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
-      "pmid": "43213019",
-      "title": "Abstract Supplement: Drug Development.",
-      "authors": [
-        "Brinkley TE",
-        "Leng I",
-        "Register T",
-        "Sutphen C",
-        "Deep G",
-        "Risacher S",
-        "Sai KKS",
-        "Rundle M",
-        "Ma D",
-        "Craft S"
-      ],
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "date": "2026-12",
-      "date_precision": "month",
-      "year": 2026,
-      "doi": "10.1002/alz71969_010893",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43213019/",
-      "doi_url": "https://doi.org/10.1002/alz71969_010893",
-      "pmc_url": "",
-      "areas": [
-        "Supplementation & Nutraceuticals",
-        "Alzheimer’s Disease",
-        "Obesity"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Randomized clinical trial",
-      "evidence_type_it": "Trial clinico randomizzato",
-      "source": "PubMed",
-      "first_seen": "2026-12-20",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "43139918",
@@ -4383,7 +4314,5 @@
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
     }
-  ],
-  "updated": "2026-12-20T10:26:09.161420+00:00",
-  "source": "PubMed + Library V5"
+  ]
 }
