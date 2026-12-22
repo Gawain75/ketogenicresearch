@@ -1,39 +1,38 @@
 {
-  "generated_at": "2026-12-21T10:32:32+00:00",
+  "generated_at": "2026-12-22T10:11:51+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 1,
-  "excluded_count": 128,
+  "auto_approved_count": 2,
+  "excluded_count": 127,
   "records": [
     {
-      "pmid": "43217861",
-      "title": "Meal-related interictal epileptiform discharge fluctuations in ketogenic-diet-treated GLUT1 deficiency syndrome: an exploratory prospective observational study.",
+      "pmid": "42504927",
+      "title": "Physiology and diagnostic potential of beta-hydroxybutyrate in neonatal glycemia-a prospective cohort study.",
       "authors": [
-        "Pescaru G",
-        "Cazacu C",
-        "Bârcă D",
-        "Sandu C",
-        "Severin E",
-        "Craiu D"
+        "Hoermann H",
+        "Mayatepek E",
+        "Meissner T",
+        "Roeper M",
+        "Kummer S"
       ],
-      "journal": "Brain & development",
-      "date": "2026-12-20",
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "date": "2026-12-21",
       "date_precision": "day",
       "year": 2026,
-      "doi": "10.1016/j.braindev.2026.104635",
+      "doi": "10.1210/clinem/dgag300",
       "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43217861/",
-      "doi_url": "https://doi.org/10.1016/j.braindev.2026.104635",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42504927/",
+      "doi_url": "https://doi.org/10.1210/clinem/dgag300",
       "pmc_url": "",
       "areas": [
-        "GLUT1 Deficiency Syndrome"
+        "Diabetes & Glucose Metabolism"
       ],
-      "category_confidence": 7,
+      "category_confidence": 2,
       "evidence_type": "Observational human study",
       "evidence_type_it": "Studio osservazionale umano",
       "source": "PubMed",
-      "first_seen": "2026-12-21",
+      "first_seen": "2026-09-30",
       "status": "new",
       "auto_eligible": true,
       "curation_status": "auto-approved"
@@ -1162,6 +1161,42 @@
       "curation_status": "excluded-low-confidence"
     },
     {
+      "pmid": "43218501",
+      "title": "Ketogenic diet mitigates sepsis-related acquired weakness in conjunction with SIRT3 upregulation and macrophage M2 polarization.",
+      "authors": [
+        "Miao Y",
+        "Peng Y",
+        "Yang Y",
+        "Chen S",
+        "Song J",
+        "Xie L",
+        "Huang Z",
+        "Ma X",
+        "Liu W",
+        "Xie P"
+      ],
+      "journal": "Nutrition & metabolism",
+      "date": "2026-09-18",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1186/s12986-026-01212-2",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43218501/",
+      "doi_url": "https://doi.org/10.1186/s12986-026-01212-2",
+      "pmc_url": "",
+      "areas": [
+        "Sarcopenia & Skeletal Muscle"
+      ],
+      "category_confidence": 2,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-22",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
       "pmid": "42827849",
       "title": "Role of the ketogenic diet in neurodevelopmental disorders: neuroprotection and clinical practice.",
       "authors": [
@@ -1880,37 +1915,6 @@
       "category_confidence": 0,
       "evidence_type": "Review",
       "evidence_type_it": "Revisione",
-      "source": "PubMed",
-      "first_seen": "2026-09-30",
-      "status": "indexed",
-      "auto_eligible": false,
-      "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "42504927",
-      "title": "Physiology and diagnostic potential of beta-hydroxybutyrate in neonatal glycemia - a prospective cohort study.",
-      "authors": [
-        "Hoermann H",
-        "Mayatepek E",
-        "Meissner T",
-        "Roeper M",
-        "Kummer S"
-      ],
-      "journal": "The Journal of clinical endocrinology and metabolism",
-      "date": "2026-07-27",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1210/clinem/dgag300",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42504927/",
-      "doi_url": "https://doi.org/10.1210/clinem/dgag300",
-      "pmc_url": "",
-      "areas": [
-        "Other / General"
-      ],
-      "category_confidence": 1,
-      "evidence_type": "Other",
-      "evidence_type_it": "Altro",
       "source": "PubMed",
       "first_seen": "2026-09-30",
       "status": "indexed",
