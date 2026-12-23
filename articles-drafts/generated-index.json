@@ -141,7 +141,8 @@
     "43211462",
     "43214363",
     "43217861",
-    "43217865"
+    "43217865",
+    "43227496"
   ],
   "failures": [
     {
@@ -2061,9 +2062,27 @@
       "at": "2026-12-23T10:01:16.017788+00:00",
       "stage": "source",
       "error": "PubMed abstract unavailable"
+    },
+    {
+      "pmid": "43226862",
+      "at": "2026-12-23T11:00:15.435870+00:00",
+      "stage": "generation",
+      "error": "Groq HTTP 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m2v9fhzme29te5cqydhvxz4y` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8106, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n"
+    },
+    {
+      "pmid": "43226810",
+      "at": "2026-12-23T11:01:36.390877+00:00",
+      "stage": "verification",
+      "issues": [
+        "The description of the change in cell composition reverses the ratio reported in the source (source reports increased C‑peptide‑glucagon+ to C‑peptide+ glucagon‑ ratio; draft states increased C‑peptide+ / glucagon‑ to C‑peptide‑ / glucagon+ ratio).",
+        "The draft does not provide any quantitative data (e.g., magnitude of change, sample size) that the source does not report, but the inaccurate ratio constitutes a factual error."
+      ],
+      "unsupported_claims": [
+        "Increased ratio of C‑peptide‑positive/glucagon‑negative to C‑peptide‑negative/glucagon‑positive cells"
+      ]
     }
   ],
-  "updated_at": "2026-12-23T10:02:35.322218+00:00",
+  "updated_at": "2026-12-23T11:03:25.896525+00:00",
   "source_unavailable_pmids": [
     "42228138",
     "42642354",
@@ -2085,7 +2104,7 @@
     "43149639"
   ],
   "last_run": {
-    "attempted_candidates": 2,
+    "attempted_candidates": 4,
     "published_articles": 1,
     "status": "published"
   }
