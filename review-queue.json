@@ -1,11 +1,41 @@
 {
-  "generated_at": "2026-12-23T09:57:46+00:00",
+  "generated_at": "2026-12-24T10:20:35+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 4,
+  "auto_approved_count": 1,
   "excluded_count": 127,
   "records": [
+    {
+      "pmid": "43230584",
+      "title": "Ketone Bodies as Metabolic Signals in Polyendocrine Metabolic Ovarian Syndrome.",
+      "authors": [
+        "Falkenhain K",
+        "Fuller OK",
+        "Sabag A",
+        "Redman LM"
+      ],
+      "journal": "American journal of physiology. Cell physiology",
+      "date": "2026-12-23",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1152/ajpcell.90038.2026",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43230584/",
+      "doi_url": "https://doi.org/10.1152/ajpcell.90038.2026",
+      "pmc_url": "",
+      "areas": [
+        "Diabetes & Glucose Metabolism"
+      ],
+      "category_confidence": 2,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-24",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
     {
       "pmid": "42228138",
       "title": "Correction to: Circulating ketone bodies and risk of incident atrial fibrillation: insights from the MESA and UK Biobank cohorts.",
@@ -30,113 +60,6 @@
       "status": "new",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43226862",
-      "title": "Sex-specific association between β-hydroxybutyrate and insulin sensitivity in Chinese patients with newly diagnosed type 2 diabetes.",
-      "authors": [
-        "Guo Z",
-        "Zhang H",
-        "Wang G",
-        "Shen T",
-        "Sheng Z",
-        "Ju Y",
-        "Kong Y"
-      ],
-      "journal": "Endocrine",
-      "date": "2026-12-22",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1007/s12020-026-04952-6",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43226862/",
-      "doi_url": "https://doi.org/10.1007/s12020-026-04952-6",
-      "pmc_url": "",
-      "areas": [
-        "Diabetes & Glucose Metabolism"
-      ],
-      "category_confidence": 8,
-      "evidence_type": "Observational human study",
-      "evidence_type_it": "Studio osservazionale umano",
-      "source": "PubMed",
-      "first_seen": "2026-12-23",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
-      "pmid": "43226810",
-      "title": "β-Hydroxybutyrate alters beta cell identity and function in human islets.",
-      "authors": [
-        "Chae YS",
-        "Ajie M",
-        "de Winter TJJ",
-        "Hammink EJ",
-        "van der Wel EJ",
-        "Roodzant MJ",
-        "Carlotti F",
-        "Engelse MA",
-        "de Koning EJP"
-      ],
-      "journal": "Diabetologia",
-      "date": "2026-12-22",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1007/s00125-026-06924-x",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43226810/",
-      "doi_url": "https://doi.org/10.1007/s00125-026-06924-x",
-      "pmc_url": "",
-      "areas": [
-        "Diabetes & Glucose Metabolism"
-      ],
-      "category_confidence": 2,
-      "evidence_type": "Other",
-      "evidence_type_it": "Altro",
-      "source": "PubMed",
-      "first_seen": "2026-12-23",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
-    },
-    {
-      "pmid": "43227496",
-      "title": "Impacts of ketogenic diet and physical exercise on narcolepsy type 1: a randomized controlled trial.",
-      "authors": [
-        "Tepel F",
-        "Bijlenga D",
-        "Cintosun H",
-        "Mann L",
-        "Lemberger H",
-        "Hidalgo H",
-        "Borth D",
-        "Vael V",
-        "Mayer G",
-        "Penner IK",
-        "Hanakam F",
-        "Lammers GJ",
-        "Kallweit U"
-      ],
-      "journal": "Sleep medicine",
-      "date": "2026-12-19",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.sleep.2026.109451",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43227496/",
-      "doi_url": "https://doi.org/10.1016/j.sleep.2026.109451",
-      "pmc_url": "",
-      "areas": [
-        "Exercise & Performance"
-      ],
-      "category_confidence": 6,
-      "evidence_type": "Randomized clinical trial",
-      "evidence_type_it": "Trial clinico randomizzato",
-      "source": "PubMed",
-      "first_seen": "2026-12-23",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "43217865",
@@ -546,35 +469,6 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43063882",
-      "title": "Alcohol-associated attenuation of postmortem β-hydroxybutyrate and complementary biochemical findings in fatal hypothermia.",
-      "authors": [
-        "Jung JE",
-        "Shim YT",
-        "Nam GM"
-      ],
-      "journal": "Forensic science international",
-      "date": "2026-11-17",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.1016/j.forsciint.2026.113194",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43063882/",
-      "doi_url": "https://doi.org/10.1016/j.forsciint.2026.113194",
-      "pmc_url": "",
-      "areas": [
-        "Substance Use Disorders"
-      ],
-      "category_confidence": 2,
-      "evidence_type": "Other",
-      "evidence_type_it": "Altro",
-      "source": "PubMed",
-      "first_seen": "2026-11-21",
-      "status": "indexed",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "43044761",
