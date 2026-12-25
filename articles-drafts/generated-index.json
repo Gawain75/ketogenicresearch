@@ -142,6 +142,7 @@
     "43214363",
     "43217861",
     "43217865",
+    "43226810",
     "43226862",
     "43227496",
     "43230584",
@@ -2083,9 +2084,15 @@
       "unsupported_claims": [
         "Increased ratio of C‑peptide‑positive/glucagon‑negative to C‑peptide‑negative/glucagon‑positive cells"
       ]
+    },
+    {
+      "pmid": "43235010",
+      "at": "2026-12-25T11:09:34.290926+00:00",
+      "stage": "source",
+      "error": "PubMed abstract unavailable"
     }
   ],
-  "updated_at": "2026-12-25T10:35:15.604465+00:00",
+  "updated_at": "2026-12-25T11:10:53.569861+00:00",
   "source_unavailable_pmids": [
     "42228138",
     "42642354",
@@ -2104,10 +2111,11 @@
     "43126599",
     "43132693",
     "43139918",
-    "43149639"
+    "43149639",
+    "43235010"
   ],
   "last_run": {
-    "attempted_candidates": 1,
+    "attempted_candidates": 3,
     "published_articles": 1,
     "status": "published"
   }
