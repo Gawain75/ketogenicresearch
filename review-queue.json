@@ -1,37 +1,90 @@
 {
-  "generated_at": "2026-12-24T10:20:35+00:00",
+  "generated_at": "2026-12-25T10:29:51+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 1,
+  "auto_approved_count": 4,
   "excluded_count": 127,
   "records": [
     {
-      "pmid": "43230584",
-      "title": "Ketone Bodies as Metabolic Signals in Polyendocrine Metabolic Ovarian Syndrome.",
+      "pmid": "43241200",
+      "title": "Ketogenic Diet in Heart Failure With Reduced Ejection Fraction: The KETO-HF Pilot Randomised Controlled Trial Protocol.",
       "authors": [
-        "Falkenhain K",
-        "Fuller OK",
-        "Sabag A",
-        "Redman LM"
+        "Liao LP",
+        "Marschner S",
+        "Gan G",
+        "Thomas L",
+        "Mahananda D",
+        "Petrushevski A",
+        "Oetsch K",
+        "Fontana L",
+        "Zaman S"
       ],
-      "journal": "American journal of physiology. Cell physiology",
+      "journal": "Heart, lung & circulation",
+      "date": "2026-12-24",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.hlc.2026.08.008",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241200/",
+      "doi_url": "https://doi.org/10.1016/j.hlc.2026.08.008",
+      "pmc_url": "",
+      "areas": [
+        "Cardiovascular Health"
+      ],
+      "category_confidence": 10,
+      "evidence_type": "Randomized clinical trial",
+      "evidence_type_it": "Trial clinico randomizzato",
+      "source": "PubMed",
+      "first_seen": "2026-12-25",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43235010",
+      "title": "Author Correction: Ketogenic diet-induced bile acids protect against obesity through reduced calorie absorption.",
+      "authors": [
+        "Li X",
+        "Yang J",
+        "Zhou X",
+        "Dai C",
+        "Kong M",
+        "Xie L",
+        "Liu C",
+        "Liu Y",
+        "Li D",
+        "Ma X",
+        "Dai Y",
+        "Sun Y",
+        "Jian Z",
+        "Guo X",
+        "Lin X",
+        "Li Y",
+        "Sun L",
+        "Liu X",
+        "Jin L",
+        "Tang H",
+        "Zheng Y",
+        "Hong S"
+      ],
+      "journal": "Nature metabolism",
       "date": "2026-12-23",
       "date_precision": "day",
       "year": 2026,
-      "doi": "10.1152/ajpcell.90038.2026",
+      "doi": "10.1038/s42255-026-01707-5",
       "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43230584/",
-      "doi_url": "https://doi.org/10.1152/ajpcell.90038.2026",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43235010/",
+      "doi_url": "https://doi.org/10.1038/s42255-026-01707-5",
       "pmc_url": "",
       "areas": [
-        "Diabetes & Glucose Metabolism"
+        "Obesity"
       ],
-      "category_confidence": 2,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
+      "category_confidence": 6,
+      "evidence_type": "Other",
+      "evidence_type_it": "Altro",
       "source": "PubMed",
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "status": "new",
       "auto_eligible": true,
       "curation_status": "auto-approved"
@@ -128,6 +181,34 @@
       "curation_status": "excluded-low-confidence"
     },
     {
+      "pmid": "43238173",
+      "title": "GLUT1 Deficiency Syndrome: Cellular Mechanisms of Brain Energy Failure and Emerging Therapeutic Strategies.",
+      "authors": [
+        "Na JH",
+        "Lee YM"
+      ],
+      "journal": "Cells",
+      "date": "2026-12-13",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3390/cells15242272",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43238173/",
+      "doi_url": "https://doi.org/10.3390/cells15242272",
+      "pmc_url": "",
+      "areas": [
+        "GLUT1 Deficiency Syndrome"
+      ],
+      "category_confidence": 8,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-25",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
       "pmid": "43178093",
       "title": "Ketogenic Diet Alleviates Aβ-Induced Neuronal Injury by Attenuating Oxidative Stress via the SIRT1/PPARγ/Nrf2 Pathway.",
       "authors": [
@@ -156,7 +237,7 @@
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
       "first_seen": "2026-12-13",
-      "status": "new",
+      "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
     },
@@ -200,7 +281,7 @@
       "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
       "first_seen": "2026-12-10",
-      "status": "new",
+      "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
     },
@@ -402,6 +483,37 @@
       "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
+    },
+    {
+      "pmid": "43239200",
+      "title": "Community Pharmacists' Familiarity and Professional Exposure to Ketogenic Supplements for Epilepsy: An Exploratory Cross-Sectional Study in Portugal.",
+      "authors": [
+        "Oliveira R",
+        "Mateus ARS",
+        "Campos MJ",
+        "Pena A"
+      ],
+      "journal": "Pharmacy (Basel, Switzerland)",
+      "date": "2026-11-25",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.3390/pharmacy14090177",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43239200/",
+      "doi_url": "https://doi.org/10.3390/pharmacy14090177",
+      "pmc_url": "",
+      "areas": [
+        "Epilepsy",
+        "Supplementation & Nutraceuticals"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Other",
+      "evidence_type_it": "Altro",
+      "source": "PubMed",
+      "first_seen": "2026-12-25",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
     },
     {
       "pmid": "43164202",
