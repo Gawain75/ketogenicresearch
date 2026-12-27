@@ -1,11 +1,39 @@
 {
-  "generated_at": "2026-12-26T09:57:02+00:00",
+  "generated_at": "2026-12-27T10:15:33+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
   "auto_approved_count": 0,
-  "excluded_count": 127,
+  "excluded_count": 128,
   "records": [
+    {
+      "pmid": "43243253",
+      "title": "Oral administration of a self-assembled biodegradable β-hydroxybutyrate nano-prodrug protects against cisplatin-induced acute kidney injury.",
+      "authors": [
+        "Tri BD",
+        "Nagasaki Y"
+      ],
+      "journal": "International journal of pharmaceutics",
+      "date": "2026-12-26",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.ijpharm.2026.127836",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43243253/",
+      "doi_url": "https://doi.org/10.1016/j.ijpharm.2026.127836",
+      "pmc_url": "",
+      "areas": [
+        "Other / General"
+      ],
+      "category_confidence": 1,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2026-12-27",
+      "status": "new",
+      "auto_eligible": false,
+      "curation_status": "excluded-low-confidence"
+    },
     {
       "pmid": "42228138",
       "title": "Correction to: Circulating ketone bodies and risk of incident atrial fibrillation: insights from the MESA and UK Biobank cohorts.",
