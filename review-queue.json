@@ -1,40 +1,43 @@
 {
-  "generated_at": "2026-12-30T10:43:53+00:00",
+  "generated_at": "2026-12-31T10:53:14+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 2,
-  "excluded_count": 128,
+  "auto_approved_count": 0,
+  "excluded_count": 129,
   "records": [
     {
-      "pmid": "43253314",
-      "title": "Sequential Management of Stage 3/Type III Lipedema With a Ketogenic Dietary Phase Followed by Adjunctive Photothermal Biomodulated Autologous Platelet-Rich Plasma: A Descriptive Case Report.",
+      "pmid": "43258711",
+      "title": "Β-Hydroxybutyrate attenuates experimental intervertebral disc degeneration and protects nucleus pulposus cells in part through IGF2BP2 and MAP4.",
       "authors": [
-        "Farré IB",
-        "Falcomer M",
-        "Bové NC"
+        "Wang X",
+        "Lin X",
+        "Zou K",
+        "Su W",
+        "Niu T",
+        "Lu H",
+        "Xu W"
       ],
-      "journal": "The American journal of case reports",
-      "date": "2026-12-29",
+      "journal": "Cellular signalling",
+      "date": "2026-12-30",
       "date_precision": "day",
       "year": 2026,
-      "doi": "10.12659/AJCR.954921",
+      "doi": "10.1016/j.cellsig.2026.113092",
       "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43253314/",
-      "doi_url": "https://doi.org/10.12659/AJCR.954921",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43258711/",
+      "doi_url": "https://doi.org/10.1016/j.cellsig.2026.113092",
       "pmc_url": "",
       "areas": [
-        "Lipedema",
-        "Obesity"
+        "Other / General"
       ],
-      "category_confidence": 6,
-      "evidence_type": "Case report / case series",
-      "evidence_type_it": "Case report / case series",
+      "category_confidence": 0,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
-      "first_seen": "2026-12-30",
+      "first_seen": "2026-12-31",
       "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
+      "auto_eligible": false,
+      "curation_status": "excluded-low-confidence"
     },
     {
       "pmid": "43243253",
@@ -88,33 +91,6 @@
       "status": "new",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "43252595",
-      "title": "Peripheral-Brain Axes in Systemic Homeostasis: Focus on the Epileptic Brain.",
-      "authors": [
-        "Gulyaeva N"
-      ],
-      "journal": "Journal of integrative neuroscience",
-      "date": "2026-12-21",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.31083/JIN58480",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43252595/",
-      "doi_url": "https://doi.org/10.31083/JIN58480",
-      "pmc_url": "",
-      "areas": [
-        "Epilepsy"
-      ],
-      "category_confidence": 9,
-      "evidence_type": "Clinical trial / intervention",
-      "evidence_type_it": "Trial clinico / intervento",
-      "source": "PubMed",
-      "first_seen": "2026-12-30",
-      "status": "new",
-      "auto_eligible": true,
-      "curation_status": "auto-approved"
     },
     {
       "pmid": "43217865",
@@ -178,7 +154,7 @@
       "evidence_type_it": "Altro",
       "source": "PubMed",
       "first_seen": "2026-12-23",
-      "status": "new",
+      "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
     },
