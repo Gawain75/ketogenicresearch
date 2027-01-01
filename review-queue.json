@@ -1,11 +1,40 @@
 {
-  "generated_at": "2026-12-31T10:53:14+00:00",
+  "generated_at": "2027-01-01T11:02:36+00:00",
   "curation_window_days": 365,
   "index_window_days": 14,
   "backfill_year": null,
-  "auto_approved_count": 0,
-  "excluded_count": 129,
+  "auto_approved_count": 3,
+  "excluded_count": 127,
   "records": [
+    {
+      "pmid": "43263308",
+      "title": "A Proposed Phased Carbohydrate Management Model for Lipedema: From Acute Therapeutic Restriction to Long-Term Adherence.",
+      "authors": [
+        "Podstrigich M",
+        "Jeziorek M"
+      ],
+      "journal": "Clinical nutrition ESPEN",
+      "date": "2026-12-31",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.clnesp.2026.105315",
+      "pmc": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43263308/",
+      "doi_url": "https://doi.org/10.1016/j.clnesp.2026.105315",
+      "pmc_url": "",
+      "areas": [
+        "Lipedema",
+        "Obesity"
+      ],
+      "category_confidence": 6,
+      "evidence_type": "Clinical trial / intervention",
+      "evidence_type_it": "Trial clinico / intervento",
+      "source": "PubMed",
+      "first_seen": "2027-01-01",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
     {
       "pmid": "43258711",
       "title": "Β-Hydroxybutyrate attenuates experimental intervertebral disc degeneration and protects nucleus pulposus cells in part through IGF2BP2 and MAP4.",
@@ -93,6 +122,88 @@
       "curation_status": "excluded-low-confidence"
     },
     {
+      "pmid": "43260785",
+      "title": "Epigenetic and allosteric control of G6PD by beta-hydroxybutyrate drives cisplatin resistance in lung adenocarcinoma.",
+      "authors": [
+        "Wang R",
+        "Li B",
+        "Yu Z",
+        "Zhang J",
+        "Yu Z",
+        "Ge L",
+        "Yu D"
+      ],
+      "journal": "iScience",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.isci.2026.118450",
+      "pmc": "PMC13922635",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43260785/",
+      "doi_url": "https://doi.org/10.1016/j.isci.2026.118450",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13922635/",
+      "areas": [
+        "Oncology & Cancer Metabolism"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Preclinical / mechanistic",
+      "evidence_type_it": "Preclinico / meccanicistico",
+      "source": "PubMed",
+      "first_seen": "2027-01-01",
+      "status": "new",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
+      "pmid": "43260761",
+      "title": "A PPARβ/δ-HMGCS2-β-hydroxybutyrate axis suppresses colon tumorigenesis through a metabolic shift.",
+      "authors": [
+        "Zhu X",
+        "Oldro KJ",
+        "Schmidt AM",
+        "Kramer AR",
+        "Hyman IS",
+        "Vannoy KO",
+        "Peters EA",
+        "James TD",
+        "Hamilton SR",
+        "Koo I",
+        "Rimal B",
+        "Tian Y",
+        "Hall MA",
+        "Garao Rico AL",
+        "Zhu B",
+        "Koshkin S",
+        "Vargas AA",
+        "Wang Y",
+        "Liao J",
+        "Cohen SM",
+        "Gonzalez FJ",
+        "Patterson AD",
+        "Peters JM"
+      ],
+      "journal": "iScience",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "year": 2026,
+      "doi": "10.1016/j.isci.2026.118541",
+      "pmc": "PMC13922673",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43260761/",
+      "doi_url": "https://doi.org/10.1016/j.isci.2026.118541",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13922673/",
+      "areas": [
+        "Oncology & Cancer Metabolism"
+      ],
+      "category_confidence": 7,
+      "evidence_type": "Other",
+      "evidence_type_it": "Altro",
+      "source": "PubMed",
+      "first_seen": "2027-01-01",
+      "status": "indexed",
+      "auto_eligible": true,
+      "curation_status": "auto-approved"
+    },
+    {
       "pmid": "43217865",
       "title": "Response of bovine endometrium to stimulation with β-hydroxybutyrate in the absence or presence of interferon-tau.",
       "authors": [
@@ -120,7 +231,7 @@
       "evidence_type_it": "Altro",
       "source": "PubMed",
       "first_seen": "2026-12-21",
-      "status": "new",
+      "status": "indexed",
       "auto_eligible": false,
       "curation_status": "excluded-low-confidence"
     },
@@ -3788,40 +3899,6 @@
       "curation_status": "excluded-low-confidence"
     },
     {
-      "pmid": "41822567",
-      "title": "Effect of direct-fed microbial feed blocks on blood β-hydroxybutyrate and milk yield in early postpartum buffaloes under field conditions.",
-      "authors": [
-        "Murty DS",
-        "Suthar V",
-        "Rathva BM",
-        "Ladola MB",
-        "Desai AB",
-        "Desai R",
-        "Patil DB",
-        "Pandya P"
-      ],
-      "journal": "Veterinary world",
-      "date": "2026-01-31",
-      "date_precision": "day",
-      "year": 2026,
-      "doi": "10.14202/vetworld.2026.440-447",
-      "pmc": "PMC12975729",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41822567/",
-      "doi_url": "https://doi.org/10.14202/vetworld.2026.440-447",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12975729/",
-      "areas": [
-        "Other / General"
-      ],
-      "category_confidence": 0,
-      "evidence_type": "Other",
-      "evidence_type_it": "Altro",
-      "source": "PubMed",
-      "first_seen": "2026-09-30",
-      "status": "indexed",
-      "auto_eligible": false,
-      "curation_status": "excluded-low-confidence"
-    },
-    {
       "pmid": "41611832",
       "title": "Comparative analysis of senolytic drugs reveals mitochondrial determinants of efficacy and resistance.",
       "authors": [
@@ -4278,39 +4355,6 @@
       "category_confidence": 0,
       "evidence_type": "Case report / case series",
       "evidence_type_it": "Case report / case series",
-      "source": "PubMed",
-      "first_seen": "2026-09-30",
-      "status": "indexed",
-      "auto_eligible": false,
-      "curation_status": "excluded-low-confidence"
-    },
-    {
-      "pmid": "41588916",
-      "title": "Effects of Milk Yield, Blood β-Hydroxybutyrate Concentrations, and Parity on Oxidative Stress and Antioxidants in Uterine Flush Fluid During the Early Postpartum Period in Lactating Holstein Friesian Dairy Cows.",
-      "authors": [
-        "Hagita Y",
-        "Miura R",
-        "Shirasuna K",
-        "Tajima T",
-        "Bandai K",
-        "Ajito T",
-        "Matsumoto H"
-      ],
-      "journal": "Animal science journal = Nihon chikusan Gakkaiho",
-      "date": "2026-01",
-      "date_precision": "year",
-      "year": 2026,
-      "doi": "10.1111/asj.70156",
-      "pmc": "",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41588916/",
-      "doi_url": "https://doi.org/10.1111/asj.70156",
-      "pmc_url": "",
-      "areas": [
-        "Other / General"
-      ],
-      "category_confidence": 1,
-      "evidence_type": "Preclinical / mechanistic",
-      "evidence_type_it": "Preclinico / meccanicistico",
       "source": "PubMed",
       "first_seen": "2026-09-30",
       "status": "indexed",
